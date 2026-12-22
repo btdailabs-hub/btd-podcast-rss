@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Silicon Vault</title>
+    <link>https://www.youtube.com/@siliconvault-i2f</link>
+    <language>en-us</language>
+    <copyright>&#169; 2026 BTD AI Media</copyright>
+    <lastBuildDate>Tue, 22 Dec 2026 14:35:22 +0700</lastBuildDate>
+    <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/silicon-vault-en.xml" rel="self" type="application/rss+xml" />
+    <description><![CDATA[Silicon Vault investigates how Big Tech empires, Wall Street deals, and multi-billion-dollar AI bets are actually built — and why they sometimes crash. Researched from public SEC filings, earnings calls, and historical records by BTD AI Media. Educational & historical analysis only — not financial advice.]]></description>
+    <itunes:subtitle>Forensic Wall Street &amp; Big Tech Documentaries</itunes:subtitle>
+    <itunes:author>BTD AI Media</itunes:author>
+    <itunes:summary><![CDATA[Silicon Vault investigates how Big Tech empires, Wall Street deals, and multi-billion-dollar AI bets are actually built — and why they sometimes crash. Researched from public SEC filings, earnings calls, and historical records by BTD AI Media. Educational & historical analysis only — not financial advice.]]></itunes:summary>
+    <itunes:owner>
+      <itunes:name>BTD AI Media</itunes:name>
+      <itunes:email>btd.ailabs@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    <itunes:category text="Business">
+      <itunes:category text="Investing" />
+    </itunes:category>
+    <item>
+      <title>Why Oracle Just Crashed: The $300B AI Cloud Debt Trap</title>
+      <description><![CDATA[In late 2025, Oracle stunned Wall Street with a $300B+ OpenAI & Stargate AI cloud contract, adding $200B+ in market value almost overnight. Months later, reality hit: negative free cash flow, a $95B CapEx surge, credit spread spikes, and a brutal stock sell-off.
+
+Watch our previous deep dives:
+- Episode 02: https://youtu.be/_1vgCTMnTkg
+
+CHAPTERS:
+00:00 The $300B ORCL Sell-Off Shockwave
+00:47 Act 1: The Forgotten Cloud Underdog (1977–2020)
+04:22 Act 2: The $300 Billion Stargate Coup
+08:31 Act 3: The $90 Billion Upfront Cash Trap
+12:39 Act 4: The $135 Billion Debt & CDS Shock
+16:07 Act 5: Inside Oracle's $110B Escape Plan
+19:00 Act 6: The 2027 AI Infrastructure Warning
+
+Subscribe to Silicon Vault for weekly Wall Street & Big Tech forensic documentaries.
+
+Disclosure: AI-assisted voiceover, broadcast data visualizations, and synthetic illustrative footage are used alongside licensed stock imagery for historical and educational journalism. This documentary analyzes public financial filings and market events only and is NOT financial or investment advice.]]></description>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep03</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep03.mp3" length="21259536" type="audio/mpeg" />
+      <itunes:title>Why Oracle Just Crashed: The $300B AI Cloud Debt Trap</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>22:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>How Twitter Went From a $44B Disaster to a $100B+ AI Empire</title>
+      <description><![CDATA[In October 2022, Elon Musk paid $44 billion for a company losing $4M every single day. Within a year, 80% of staff were gone, advertisers fled, and Wall Street slashed its valuation by 79% to $9.4 billion. Yet behind the chaos, burning down the blue bird funded a 200,000-GPU AI supercomputer in 122 days—turning X and xAI into a $100B+ empire.
+
+Watch Episode 01 (Nvidia $3T Story): https://www.youtube.com/watch?v=g0Yd5rRO1KA
+
+Chapters:
+0:00 The $44B Mistake
+0:28 Part 1: The $44 Billion Impulse Tweet
+3:20 Part 2: Burning the House Down (-79% Crash)
+6:50 Part 3: Kill the Bird, Feed the AI (122-Day Colossus)
+10:25 Part 4: The $100B+ Plot Twist & Hidden Lifelines
+15:30 Part 5: Global Regulatory Wars (EU, Brazil & OpenAI Lawsuit)
+18:00 Part 6: The Everything Ecosystem (X Money, Starlink & Optimus)
+
+#ElonMusk #Twitter #xAI #BusinessDocumentary #SiliconVault #AI]]></description>
+      <pubDate>Tue, 22 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep02</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep02.mp3" length="19864807" type="audio/mpeg" />
+      <itunes:title>How Twitter Went From a $44B Disaster to a $100B+ AI Empire</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>How 3 Guys at Denny's Built a $3 Trillion Empire</title>
+      <description><![CDATA[In 1993, three engineers met at a Denny's diner in San Jose and sketched a company that nearly went bankrupt twice before becoming the $3 trillion backbone of global AI. Educational documentary by Silicon Vault.]]></description>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep01</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep01.mp3" length="8182012" type="audio/mpeg" />
+      <itunes:title>How 3 Guys at Denny's Built a $3 Trillion Empire</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>08:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+  </channel>
+</rss>

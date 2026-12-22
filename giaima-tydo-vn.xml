@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Giải Mã Tỷ Đô</title>
+    <link>https://www.youtube.com/@giaimatydo-z6s</link>
+    <language>vi</language>
+    <copyright>&#169; 2026 BTD AI Media</copyright>
+    <lastBuildDate>Tue, 22 Dec 2026 14:35:22 +0700</lastBuildDate>
+    <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/giaima-tydo-vn.xml" rel="self" type="application/rss+xml" />
+    <description><![CDATA[Giải Mã Tỷ Đô là chuỗi phóng sự điều tra chuyên sâu về các thương vụ tỷ đô, đế chế công nghệ Thung lũng Silicon và những cú sập lịch sử trên Phố Wall. Biên tập từ báo cáo tài chính công khai và dữ liệu thị trường bởi BTD AI Media. Chỉ mang tính giáo dục — không phải lời khuyên đầu tư.]]></description>
+    <itunes:subtitle>Phóng Sự Điều Tra Tài Chính &amp; Công Nghệ Toàn Cầu</itunes:subtitle>
+    <itunes:author>BTD AI Media</itunes:author>
+    <itunes:summary><![CDATA[Giải Mã Tỷ Đô là chuỗi phóng sự điều tra chuyên sâu về các thương vụ tỷ đô, đế chế công nghệ Thung lũng Silicon và những cú sập lịch sử trên Phố Wall. Biên tập từ báo cáo tài chính công khai và dữ liệu thị trường bởi BTD AI Media. Chỉ mang tính giáo dục — không phải lời khuyên đầu tư.]]></itunes:summary>
+    <itunes:owner>
+      <itunes:name>BTD AI Media</itunes:name>
+      <itunes:email>btd.ailabs@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    <itunes:category text="Business">
+      <itunes:category text="Investing" />
+    </itunes:category>
+    <item>
+      <title>Vì Sao Oracle Sụp Đổ? Cái Bẫy Nợ Đám Mây AI 300 Tỷ Đô</title>
+      <description><![CDATA[Cuối năm 2025, Oracle làm chấn động Phố Wall với hợp đồng đám mây AI Stargate trị giá hơn 300 tỷ USD cùng OpenAI, thổi vốn hóa tăng vọt chỉ sau một đêm. Nhưng chỉ vài tháng sau, dòng tiền tự do âm kỷ lục, hóa đơn đầu tư hạ tầng 95 tỷ USD/năm và núi nợ trái phiếu đã châm ngòi cho cú bán tháo khốc liệt.
+
+Xem thêm tập trước của Giải Mã Tỷ Đô:
+- Tập 02: https://youtu.be/dzUe8fAxm4o
+
+MỤC LỤC PHIM TÀI LIỆU:
+00:00 Cơn Bão Bán Tháo Cổ Phiếu Oracle (ORCL)
+00:45 Hồi 1: Kẻ Chiếu Dưới Bị Lãng Quên (1977–2020)
+04:03 Hồi 2: Cú Áp Phe Siêu Tổ Hợp Stargate 300 Tỷ Đô
+07:46 Hồi 3: Cái Bẫy Đốt Tiền Mặt 90 Tỷ Đô Trước Khi Thu Lãi
+11:25 Hồi 4: Cú Sốc Nợ 135 Tỷ Đô & Làn Sóng Phòng Vệ Trái Phiếu
+14:35 Hồi 5: Kế Hoạch Thoát Hiểm 110 Tỷ Đô Của Oracle
+17:19 Hồi 6: Lời Cảnh Tỉnh Cho Cơn Sốt Hạ Tầng AI Năm 2027
+
+Đăng ký kênh Giải Mã Tỷ Đô để theo dõi các hồ sơ phá án tài chính & công nghệ toàn cầu.
+
+Công bố minh bạch: Tác phẩm phóng sự tài liệu lịch sử & giáo dục này có sử dụng thuyết minh AI đa giọng đọc, đồ họa dữ liệu tòa soạn và cảnh quay AI minh họa kết hợp tư liệu báo chí hợp pháp. Nội dung chỉ phân tích sự kiện & báo cáo tài chính công khai, KHÔNG phải lời khuyên đầu tư tài chính.]]></description>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep03</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep03.mp3" length="19601910" type="audio/mpeg" />
+      <itunes:title>Vì Sao Oracle Sụp Đổ? Cái Bẫy Nợ Đám Mây AI 300 Tỷ Đô</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>Twitter Từ Thảm Họa 44 Tỷ Đô Lột Xác Thành Đế Chế AI 100 Tỷ Đô Thế Nào?</title>
+      <description><![CDATA[Tháng 10/2022, Elon Musk chi 44 tỷ USD mua lại Twitter khi công ty đang lỗ 4 triệu USD mỗi ngày. Chỉ sau một năm, 80% nhân sự bị sa thải, nhãn hàng lớn rút sạch quảng cáo và Phố Wall hạ định giá tới 79% xuống còn 9,4 tỷ USD. Nhưng đằng sau cơn hỗn loạn ấy là nước cờ táo bạo: dựng siêu máy tính AI 200.000 GPU Colossus trong 122 ngày, vượt qua các cuộc chiến pháp lý toàn cầu và biến X cùng xAI thành đế chế vượt mốc 100 tỷ USD.
+
+Xem lại Tập 01 (Đế chế Nvidia 3 Nghìn Tỷ USD): https://www.youtube.com/watch?v=ifFeUYcK_V8
+
+Mục lục:
+0:00 Sai lầm 44 tỷ USD?
+0:28 Phần 1: Dòng Tweet Bốc Đồng 44 Tỷ Đô
+3:20 Phần 2: Đốt Cháy Ngôi Nhà Cũ (Định giá rơi -79%)
+6:50 Phần 3: Khai Tử Chim Xanh, Nuôi Bộ Não AI (122 Ngày Colossus)
+10:25 Phần 4: Cú Lật Kèo Hơn 100 Tỷ Đô & 3 Phao Cứu Sinh
+15:10 Phần 5: Cuộc Chiến Pháp Lý Toàn Cầu (EU, Brazil & OpenAI)
+17:45 Phần 6: Hệ Sinh Thái Vạn Năng (X Money, Starlink & Optimus)
+
+#ElonMusk #Twitter #xAI #GiaiMaTyDo #KinhDoanh #CongNgheAI]]></description>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep02</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep02.mp3" length="19625734" type="audio/mpeg" />
+      <itunes:title>Twitter Từ Thảm Họa 44 Tỷ Đô Lột Xác Thành Đế Chế AI 100 Tỷ Đô Thế Nào?</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>3 Chàng Trai Ngồi Quán Bình Dân Dựng Đế Chế 3 Nghìn Tỷ USD Như Thế Nào?</title>
+      <description><![CDATA[Năm 1993, ba kỹ sư ngồi tại quán ăn bình dân Denny's ở San Jose đã đặt nền móng cho tập đoàn suýt phá sản hai lần trước khi trở thành đế chế chip AI 3 nghìn tỷ USD. Phóng sự tài chính bởi Giải Mã Tỷ Đô.]]></description>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep01</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep01.mp3" length="8467896" type="audio/mpeg" />
+      <itunes:title>3 Chàng Trai Ngồi Quán Bình Dân Dựng Đế Chế 3 Nghìn Tỷ USD Như Thế Nào?</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>08:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+  </channel>
+</rss>

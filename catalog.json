@@ -1,0 +1,69 @@
+{
+  "base_url": "https://btdailabs-hub.github.io/btd-podcast-rss",
+  "shows": {
+    "en": [
+      {
+        "ep_num": 1,
+        "guid": "btd-ai-media-silicon-vault-en-ep01",
+        "title": "How 3 Guys at Denny's Built a $3 Trillion Empire",
+        "description": "In 1993, three engineers met at a Denny's diner in San Jose and sketched a company that nearly went bankrupt twice before becoming the $3 trillion backbone of global AI. Educational documentary by Silicon Vault.",
+        "pub_iso": "2026-12-21T17:00:00+07:00",
+        "mp3_rel": "episodes/en/ep01.mp3",
+        "bytes": 8182012,
+        "duration_sec": 511
+      },
+      {
+        "ep_num": 2,
+        "guid": "btd-ai-media-silicon-vault-en-ep02",
+        "title": "How Twitter Went From a $44B Disaster to a $100B+ AI Empire",
+        "description": "In October 2022, Elon Musk paid $44 billion for a company losing $4M every single day. Within a year, 80% of staff were gone, advertisers fled, and Wall Street slashed its valuation by 79% to $9.4 billion. Yet behind the chaos, burning down the blue bird funded a 200,000-GPU AI supercomputer in 122 days—turning X and xAI into a $100B+ empire.\n\nWatch Episode 01 (Nvidia $3T Story): https://www.youtube.com/watch?v=g0Yd5rRO1KA\n\nChapters:\n0:00 The $44B Mistake\n0:28 Part 1: The $44 Billion Impulse Tweet\n3:20 Part 2: Burning the House Down (-79% Crash)\n6:50 Part 3: Kill the Bird, Feed the AI (122-Day Colossus)\n10:25 Part 4: The $100B+ Plot Twist & Hidden Lifelines\n15:30 Part 5: Global Regulatory Wars (EU, Brazil & OpenAI Lawsuit)\n18:00 Part 6: The Everything Ecosystem (X Money, Starlink & Optimus)\n\n#ElonMusk #Twitter #xAI #BusinessDocumentary #SiliconVault #AI",
+        "pub_iso": "2026-12-22T17:00:00+07:00",
+        "mp3_rel": "episodes/en/ep02.mp3",
+        "bytes": 19864807,
+        "duration_sec": 1241
+      },
+      {
+        "ep_num": 3,
+        "guid": "btd-ai-media-silicon-vault-en-ep03",
+        "title": "Why Oracle Just Crashed: The $300B AI Cloud Debt Trap",
+        "description": "In late 2025, Oracle stunned Wall Street with a $300B+ OpenAI & Stargate AI cloud contract, adding $200B+ in market value almost overnight. Months later, reality hit: negative free cash flow, a $95B CapEx surge, credit spread spikes, and a brutal stock sell-off.\n\nWatch our previous deep dives:\n- Episode 02: https://youtu.be/_1vgCTMnTkg\n\nCHAPTERS:\n00:00 The $300B ORCL Sell-Off Shockwave\n00:47 Act 1: The Forgotten Cloud Underdog (1977–2020)\n04:22 Act 2: The $300 Billion Stargate Coup\n08:31 Act 3: The $90 Billion Upfront Cash Trap\n12:39 Act 4: The $135 Billion Debt & CDS Shock\n16:07 Act 5: Inside Oracle's $110B Escape Plan\n19:00 Act 6: The 2027 AI Infrastructure Warning\n\nSubscribe to Silicon Vault for weekly Wall Street & Big Tech forensic documentaries.\n\nDisclosure: AI-assisted voiceover, broadcast data visualizations, and synthetic illustrative footage are used alongside licensed stock imagery for historical and educational journalism. This documentary analyzes public financial filings and market events only and is NOT financial or investment advice.",
+        "pub_iso": "2026-12-23T17:00:00+07:00",
+        "mp3_rel": "episodes/en/ep03.mp3",
+        "bytes": 21259536,
+        "duration_sec": 1329
+      }
+    ],
+    "vn": [
+      {
+        "ep_num": 1,
+        "guid": "btd-ai-media-giaima-tydo-vn-ep01",
+        "title": "3 Chàng Trai Ngồi Quán Bình Dân Dựng Đế Chế 3 Nghìn Tỷ USD Như Thế Nào?",
+        "description": "Năm 1993, ba kỹ sư ngồi tại quán ăn bình dân Denny's ở San Jose đã đặt nền móng cho tập đoàn suýt phá sản hai lần trước khi trở thành đế chế chip AI 3 nghìn tỷ USD. Phóng sự tài chính bởi Giải Mã Tỷ Đô.",
+        "pub_iso": "2026-12-21T06:00:00+07:00",
+        "mp3_rel": "episodes/vn/ep01.mp3",
+        "bytes": 8467896,
+        "duration_sec": 529
+      },
+      {
+        "ep_num": 2,
+        "guid": "btd-ai-media-giaima-tydo-vn-ep02",
+        "title": "Twitter Từ Thảm Họa 44 Tỷ Đô Lột Xác Thành Đế Chế AI 100 Tỷ Đô Thế Nào?",
+        "description": "Tháng 10/2022, Elon Musk chi 44 tỷ USD mua lại Twitter khi công ty đang lỗ 4 triệu USD mỗi ngày. Chỉ sau một năm, 80% nhân sự bị sa thải, nhãn hàng lớn rút sạch quảng cáo và Phố Wall hạ định giá tới 79% xuống còn 9,4 tỷ USD. Nhưng đằng sau cơn hỗn loạn ấy là nước cờ táo bạo: dựng siêu máy tính AI 200.000 GPU Colossus trong 122 ngày, vượt qua các cuộc chiến pháp lý toàn cầu và biến X cùng xAI thành đế chế vượt mốc 100 tỷ USD.\n\nXem lại Tập 01 (Đế chế Nvidia 3 Nghìn Tỷ USD): https://www.youtube.com/watch?v=ifFeUYcK_V8\n\nMục lục:\n0:00 Sai lầm 44 tỷ USD?\n0:28 Phần 1: Dòng Tweet Bốc Đồng 44 Tỷ Đô\n3:20 Phần 2: Đốt Cháy Ngôi Nhà Cũ (Định giá rơi -79%)\n6:50 Phần 3: Khai Tử Chim Xanh, Nuôi Bộ Não AI (122 Ngày Colossus)\n10:25 Phần 4: Cú Lật Kèo Hơn 100 Tỷ Đô & 3 Phao Cứu Sinh\n15:10 Phần 5: Cuộc Chiến Pháp Lý Toàn Cầu (EU, Brazil & OpenAI)\n17:45 Phần 6: Hệ Sinh Thái Vạn Năng (X Money, Starlink & Optimus)\n\n#ElonMusk #Twitter #xAI #GiaiMaTyDo #KinhDoanh #CongNgheAI",
+        "pub_iso": "2026-12-22T06:00:00+07:00",
+        "mp3_rel": "episodes/vn/ep02.mp3",
+        "bytes": 19625734,
+        "duration_sec": 1227
+      },
+      {
+        "ep_num": 3,
+        "guid": "btd-ai-media-giaima-tydo-vn-ep03",
+        "title": "Vì Sao Oracle Sụp Đổ? Cái Bẫy Nợ Đám Mây AI 300 Tỷ Đô",
+        "description": "Cuối năm 2025, Oracle làm chấn động Phố Wall với hợp đồng đám mây AI Stargate trị giá hơn 300 tỷ USD cùng OpenAI, thổi vốn hóa tăng vọt chỉ sau một đêm. Nhưng chỉ vài tháng sau, dòng tiền tự do âm kỷ lục, hóa đơn đầu tư hạ tầng 95 tỷ USD/năm và núi nợ trái phiếu đã châm ngòi cho cú bán tháo khốc liệt.\n\nXem thêm tập trước của Giải Mã Tỷ Đô:\n- Tập 02: https://youtu.be/dzUe8fAxm4o\n\nMỤC LỤC PHIM TÀI LIỆU:\n00:00 Cơn Bão Bán Tháo Cổ Phiếu Oracle (ORCL)\n00:45 Hồi 1: Kẻ Chiếu Dưới Bị Lãng Quên (1977–2020)\n04:03 Hồi 2: Cú Áp Phe Siêu Tổ Hợp Stargate 300 Tỷ Đô\n07:46 Hồi 3: Cái Bẫy Đốt Tiền Mặt 90 Tỷ Đô Trước Khi Thu Lãi\n11:25 Hồi 4: Cú Sốc Nợ 135 Tỷ Đô & Làn Sóng Phòng Vệ Trái Phiếu\n14:35 Hồi 5: Kế Hoạch Thoát Hiểm 110 Tỷ Đô Của Oracle\n17:19 Hồi 6: Lời Cảnh Tỉnh Cho Cơn Sốt Hạ Tầng AI Năm 2027\n\nĐăng ký kênh Giải Mã Tỷ Đô để theo dõi các hồ sơ phá án tài chính & công nghệ toàn cầu.\n\nCông bố minh bạch: Tác phẩm phóng sự tài liệu lịch sử & giáo dục này có sử dụng thuyết minh AI đa giọng đọc, đồ họa dữ liệu tòa soạn và cảnh quay AI minh họa kết hợp tư liệu báo chí hợp pháp. Nội dung chỉ phân tích sự kiện & báo cáo tài chính công khai, KHÔNG phải lời khuyên đầu tư tài chính.",
+        "pub_iso": "2026-12-23T06:00:00+07:00",
+        "mp3_rel": "episodes/vn/ep03.mp3",
+        "bytes": 19601910,
+        "duration_sec": 1225
+      }
+    ]
+  }
+}
