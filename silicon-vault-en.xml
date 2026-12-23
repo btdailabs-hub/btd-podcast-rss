@@ -8,7 +8,7 @@
     <link>https://www.youtube.com/@siliconvault-i2f</link>
     <language>en-us</language>
     <copyright>&#169; 2026 BTD AI Media</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 14:35:22 +0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:38:36 +0700</lastBuildDate>
     <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/silicon-vault-en.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Silicon Vault investigates how Big Tech empires, Wall Street deals, and multi-billion-dollar AI bets are actually built — and why they sometimes crash. Researched from public SEC filings, earnings calls, and historical records by BTD AI Media. Educational & historical analysis only — not financial advice.]]></description>
     <itunes:subtitle>Forensic Wall Street &amp; Big Tech Documentaries</itunes:subtitle>
@@ -24,6 +24,37 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>How Nvidia, OpenAI &amp; CoreWeave Built a $500B AI Debt Loop</title>
+      <description><![CDATA[Inside an ordinary New Jersey warehouse sits computer hardware worth more than a Manhattan skyscraper — almost all of it bought with borrowed money.
+
+Seven years ago, CoreWeave was three former natural gas traders mining Ethereum beside a pool table. By late 2026, they had borrowed tens of billions using rapidly depreciating Nvidia GPUs as bank collateral — igniting a $500 billion circular financing loop across Nvidia, OpenAI, Meta, Microsoft, Blackstone, and Wall Street's private credit funds.
+
+In this 21-minute investigative documentary, we follow the footnotes inside SEC filings and credit agreements to uncover the 3-year GPU depreciation trap testing AI's half-trillion-dollar wager.
+
+Chapters:
+00:00 — Cold Open: The $50B Warehouse Gamble
+01:05 — Part 1: Three Gas Traders & The Ethereum Crash
+04:30 — Part 2: Turning Silicon Into Wall Street Collateral
+08:30 — Part 3: Inside The $500B Circular Money Loop
+12:45 — Part 4: The 3-Year GPU Depreciation Bomb
+16:30 — Part 5: Hidden Leases, Power Grids & Who Holds The Bag
+19:20 — Part 6: The 2027 Math Test
+
+Previous Investigation — Oracle's $300B AI Cloud Debt Trap: https://www.youtube.com/watch?v=2jmRq3E5AeQ
+Previous Investigation — Nvidia's $3T Denny's Gamble: https://www.youtube.com/watch?v=g0Yd5rRO1KA
+
+#CoreWeave #Nvidia #OpenAI #AIDebt #WallStreet #SiliconVault #BusinessDocumentary #PrivateCredit #TechFinance]]></description>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep04</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep04.mp3" length="19976402" type="audio/mpeg" />
+      <itunes:title>How Nvidia, OpenAI &amp; CoreWeave Built a $500B AI Debt Loop</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
     <item>
       <title>Why Oracle Just Crashed: The $300B AI Cloud Debt Trap</title>
       <description><![CDATA[In late 2025, Oracle stunned Wall Street with a $300B+ OpenAI & Stargate AI cloud contract, adding $200B+ in market value almost overnight. Months later, reality hit: negative free cash flow, a $95B CapEx surge, credit spread spikes, and a brutal stock sell-off.
