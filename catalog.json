@@ -73,6 +73,16 @@
         "mp3_rel": "episodes/vn/ep03.mp3",
         "bytes": 19601910,
         "duration_sec": 1225
+      },
+      {
+        "ep_num": 4,
+        "guid": "btd-ai-media-giaima-tydo-vn-ep04",
+        "title": "Vòng Xoáy Nợ AI 500 Tỷ Đô: CoreWeave, Nvidia & OpenAI Đang Đánh Cược Gì?",
+        "description": "Bên trong những nhà kho công nghiệp ở New Jersey là dàn chip AI trị giá hơn cả một tòa chọc trời Manhattan — nhưng gần như chẳng đồng nào được trả bằng tiền mặt.\n\nBảy năm trước, CoreWeave chỉ là ba tay buôn khí đốt tự nhiên lắp card đồ họa đào tiền ảo trong gara ở New Jersey. Đến năm 2026, họ đã tạo nên tiền lệ chưa từng có: đem chính những con chip GPU mất giá sau 3 năm đi thế chấp ngân hàng và các quỹ tín dụng Phố Wall để vay gần 50 tỷ USD — châm ngòi cho vòng xoáy nợ AI 500 tỷ USD nối liền Nvidia, OpenAI, Meta và Microsoft.\n\nPhóng sự điều tra dài 21 phút lần theo từng dòng thuyết minh tài chính S-1, hợp đồng pháp nhân SPV và bài toán khấu hao phần cứng sinh tử quyết định cục diện năm 2027.\n\nCác phần chính:\n00:00 — Mở đầu: Kho Chip Tỷ Đô Vay Nợ\n01:05 — Phần 1: Ba Tay Buôn Khí Đốt & Cú Sập Tiền Ảo\n04:30 — Phần 2: Biến Chip Thành Tài Sản Thế Chấp Phố Wall\n08:30 — Phần 3: Vòng Xoáy Tiền Tệ 500 Tỷ Đô\n12:45 — Phần 4: Quả Bom Khấu Hao GPU Sau 3 Năm\n16:30 — Phần 5: Hợp Đồng Thuê Ngầm & Lưới Điện Quốc Gia\n19:20 — Phần 6: Phép Thử Toán Học Năm 2027\n\nXem tập trước — Vì Sao Oracle Sụp Đổ (Bẫy Nợ 300 Tỷ$): https://www.youtube.com/watch?v=d3vt7hvxamc\nXem tập trước — Đế Chế 3 Nghìn Tỷ USD Nvidia: https://www.youtube.com/watch?v=ifFeUYcK_V8\n\n#GiaiMaTyDo #CoreWeave #Nvidia #OpenAI #TaiChinhMy #PhoWall #NoAI #PhongSuTaiChinh #CongNgheAI",
+        "pub_iso": "2026-12-24T06:00:00+07:00",
+        "mp3_rel": "episodes/vn/ep04.mp3",
+        "bytes": 19369943,
+        "duration_sec": 1211
       }
     ]
   }
