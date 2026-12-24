@@ -8,7 +8,7 @@
     <link>https://www.youtube.com/@siliconvault-i2f</link>
     <language>en-us</language>
     <copyright>&#169; 2026 BTD AI Media</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 13:46:06 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:03:40 +0700</lastBuildDate>
     <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/silicon-vault-en.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Silicon Vault investigates how Big Tech empires, Wall Street deals, and multi-billion-dollar AI bets are actually built — and why they sometimes crash. Researched from public SEC filings, earnings calls, and historical records by BTD AI Media. Educational & historical analysis only — not financial advice.]]></description>
     <itunes:subtitle>Forensic Wall Street &amp; Big Tech Documentaries</itunes:subtitle>
@@ -24,6 +24,41 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[Ep 06] The $32B FTX Scam, Explained Like You're 5</title>
+      <description><![CDATA[How did a 30-year-old playing League of Legends during a $210M Sequoia Capital pitch build a $32 billion crypto empire — and lose all of it in just 72 hours?
+
+In [Ep 06] of Silicon Vault, we break down the entire Sam Bankman-Fried & FTX scandal in plain English, explained like you're 5: from the $1M-a-day Japanese Bitcoin arbitrage pipeline and the $40M Bahamas penthouse, to the secret 'allow_negative' code backdoor draining $8 billion of customer funds, CZ's fateful tweet, and the 25-year federal prison sentence.
+
+Chapters:
+00:00 — $32 Billion Vanished in 72 Hours
+01:05 — Chapter 1: Math Genius or Reckless Gambler?
+05:45 — Chapter 2: The Cargo-Shorts Billionaire Illusion
+10:15 — Chapter 3: The Secret $8 Billion Backdoor & FTT
+14:40 — Chapter 4: 72 Hours to Total Collapse
+17:50 — Chapter 5: The Trial of the Century & 3 Rules to Protect Your Money
+
+Watch the full Silicon Vault Series: https://www.youtube.com/playlist?list=PLes6gotg0nUg
+
+Disclaimer: This video is for financial education and entertainment only, not financial or legal advice. All facts are compiled from public filings in United States v. Samuel Bankman-Fried (SDNY), Delaware Chapter 11 bankruptcy filings, and major journalistic sources.
+
+Sources:
+- U.S. Department of Justice (SDNY Sentencing Release, March 28, 2024)
+- United States v. Samuel Bankman-Fried Trial Transcripts (CourtListener, Oct-Nov 2023)
+- FTX Trading Ltd. Chapter 11 Declaration by John J. Ray III (Nov 2022)
+- CoinDesk (Ian Allison, Nov 2, 2022), Wall Street Journal, Bloomberg, Reuters, Financial Times, CNBC, Forbes, New York Times
+
+#FTX #SamBankmanFried #ExplainedLikeYoure5 #SiliconVault #Finance #Crypto]]></description>
+      <pubDate>Sat, 26 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep06</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep06.mp3" length="23257381" type="audio/mpeg" />
+      <itunes:title>[Ep 06] The $32B FTX Scam, Explained Like You're 5</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>24:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
     <item>
       <title>Why OpenAI Burns $14B a Year: The $1.4 Trillion AI Trap</title>
       <description><![CDATA[Every single second, OpenAI burns an estimated $444 in pure cash — up to $14 billion a year — while signing $1.4 trillion in long-term compute commitments across Microsoft, Oracle, Nvidia, Broadcom, and SoftBank.
