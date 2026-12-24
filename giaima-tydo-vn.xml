@@ -8,7 +8,7 @@
     <link>https://www.youtube.com/@giaimatydo-z6s</link>
     <language>vi</language>
     <copyright>&#169; 2026 BTD AI Media</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 07:46:37 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:46:06 +0700</lastBuildDate>
     <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/giaima-tydo-vn.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Giải Mã Tỷ Đô là chuỗi phóng sự điều tra chuyên sâu về các thương vụ tỷ đô, đế chế công nghệ Thung lũng Silicon và những cú sập lịch sử trên Phố Wall. Biên tập từ báo cáo tài chính công khai và dữ liệu thị trường bởi BTD AI Media. Chỉ mang tính giáo dục — không phải lời khuyên đầu tư.]]></description>
     <itunes:subtitle>Phóng Sự Điều Tra Tài Chính &amp; Công Nghệ Toàn Cầu</itunes:subtitle>
@@ -24,6 +24,42 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[Tập 06] Vụ Lừa Đảo 32 Tỷ Đô Của FTX — Giải Thích Như Cho Trẻ 5 Tuổi</title>
+      <description><![CDATA[Làm sao một thanh niên 30 tuổi tóc xù, mặc quần đùi, vừa họp gọi vốn hàng trăm triệu đô vừa chơi game Liên Minh Huyền Thoại... lại dựng nên đế chế 32 tỷ USD rồi làm bốc hơi sạch toàn bộ chỉ trong đúng 72 giờ?
+
+Trong [Tập 06] Giải Mã Tỷ Đô — phong cách Hoạt họa 2D Giải thích cực dễ hiểu (Explained Like You're 5), Giáo Sư Tỷ Đô sẽ bóc trần toàn bộ vụ lừa đảo FTX & Sam Bankman-Fried: từ cỗ máy in tiền chênh lệch giá Bitcoin Nhật Bản, căn penthouse 40 triệu USD ở Bahamas, dòng code bí mật allow_negative rút ruột 8 tỷ USD tiền khách hàng, cú Tweet lịch sử của CZ Binance cho đến phiên tòa thế kỷ và bản án 25 năm tù liên bang!
+
+Các chương chính:
+00:00 — Mở đầu: 32 tỷ USD bốc hơi trong 72 giờ
+01:15 — Chương 1: Thiên tài toán học MIT & cỗ máy in tiền chênh lệch giá Nhật Bản
+05:10 — Chương 2: Màn hóa trang tỷ phú quần đùi & biệt thự 40 triệu USD ở Bahamas
+09:30 — Chương 3: Đường ống bí mật rút ruột 8 tỷ USD & trò ảo thuật đồng xu FTT
+14:20 — Chương 4: 72 giờ địa ngục — Một dòng Tweet đánh sập đế chế 32 tỷ đô
+17:50 — Chương 5: Phiên tòa thế kỷ, bản án 25 năm tù & 3 bài học bảo vệ túi tiền
+
+Xem trọn bộ Series Giải Mã Tỷ Đô: https://www.youtube.com/playlist?list=PLPmFft-WrXDw
+
+Miễn trừ trách nhiệm: Video mang tính giáo dục tài chính và giải trí lịch sử kinh tế, không phải khuyến nghị đầu tư. Mọi tình tiết vụ án được tổng hợp từ hồ sơ công khai của Tòa án Liên bang Quận Nam New York (United States v. Samuel Bankman-Fried), hồ sơ phá sản Chương 11 Delaware và các nguồn báo chí uy tín.
+
+Nguồn tham khảo chính:
+- U.S. Department of Justice (SDNY Sentencing Press Release, March 28, 2024)
+- United States v. Samuel Bankman-Fried (CourtListener / Federal Trial Transcripts, Oct-Nov 2023)
+- FTX Trading Ltd. Chapter 11 First Day Declaration by John J. Ray III (Delaware Bankruptcy Court, Nov 2022)
+- CoinDesk (Ian Allison, Nov 2, 2022 — Alameda Research Balance Sheet Leak)
+- The Wall Street Journal, Bloomberg, Reuters, Financial Times, CNBC, Forbes, The New York Times, Sequoia Capital Archive
+
+#GiaiMaTyDo #FTX #SamBankmanFried #Tap06 #GiaiThichDeHieu #TaiChinh #LichSuKinhTe]]></description>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep06</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep06.mp3" length="22850289" type="audio/mpeg" />
+      <itunes:title>[Tập 06] Vụ Lừa Đảo 32 Tỷ Đô Của FTX — Giải Thích Như Cho Trẻ 5 Tuổi</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>23:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
     <item>
       <title>Vì Sao OpenAI Đốt 14 Tỷ USD/Năm &amp; Canh Bạc 1,4 Nghìn Tỷ Đô?</title>
       <description><![CDATA[Cứ mỗi giây trôi qua, công ty AI nổi tiếng nhất hành tinh lại đốt thêm ước tính 444 USD tiền mặt — lên tới 14 tỷ USD mỗi năm — nhưng vẫn ký loạt cam kết thuê hạ tầng tính toán khổng lồ tới 1,4 nghìn tỷ USD cùng Microsoft, Oracle, Nvidia, Broadcom và SoftBank.
