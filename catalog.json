@@ -41,6 +41,16 @@
         "mp3_rel": "episodes/en/ep04.mp3",
         "bytes": 19976402,
         "duration_sec": 1248
+      },
+      {
+        "ep_num": 5,
+        "guid": "btd-ai-media-silicon-vault-en-ep05",
+        "title": "Why OpenAI Burns $14B a Year: The $1.4 Trillion AI Trap",
+        "description": "Every single second, OpenAI burns an estimated $444 in pure cash — up to $14 billion a year — while signing $1.4 trillion in long-term compute commitments across Microsoft, Oracle, Nvidia, Broadcom, and SoftBank.\n\nIn this investigative Silicon Vault financial breakdown:\n00:00 — Cold Open: The -$444/Sec Cash Reality\n01:10 — Act 1: The 2015 Nonprofit That Rewrote Capitalism\n04:35 — Act 2: Five Days in Nov 2023 That Nearly Broke AI\n07:55 — Act 3: Inside the $14B Compute Furnace (>90% Free Users)\n11:45 — Act 4: Project Stargate & The $1.4 Trillion Promissory Web\n15:50 — Act 5: 1999 Telecom Fiber Echo vs. 3-Year Silicon Lifespan\n18:45 — Act 6: The 2027 Reckoning — Agents, Ads, IPO, or Reset\n\nSeries Playlist (All Full Documentaries): https://www.youtube.com/playlist?list=PLes6gotg0nUg\n\nDisclaimer: For educational, financial literacy, and documentary journalism purposes only — not investment advice. AI-assisted visual production & synthetic narration disclosed.\n\n#OpenAI #SamAltman #AICrash #SiliconVault #WallStreet #Nvidia #SoftBank #TechDocumentary #Finance",
+        "pub_iso": "2026-12-25T17:00:00+07:00",
+        "mp3_rel": "episodes/en/ep05.mp3",
+        "bytes": 20086325,
+        "duration_sec": 1255
       }
     ],
     "vn": [
@@ -83,6 +93,16 @@
         "mp3_rel": "episodes/vn/ep04.mp3",
         "bytes": 19369943,
         "duration_sec": 1211
+      },
+      {
+        "ep_num": 5,
+        "guid": "btd-ai-media-giaima-tydo-vn-ep05",
+        "title": "Vì Sao OpenAI Đốt 14 Tỷ USD/Năm & Canh Bạc 1,4 Nghìn Tỷ Đô?",
+        "description": "Cứ mỗi giây trôi qua, công ty AI nổi tiếng nhất hành tinh lại đốt thêm ước tính 444 USD tiền mặt — lên tới 14 tỷ USD mỗi năm — nhưng vẫn ký loạt cam kết thuê hạ tầng tính toán khổng lồ tới 1,4 nghìn tỷ USD cùng Microsoft, Oracle, Nvidia, Broadcom và SoftBank.\n\nTrong tập phóng sự điều tra tài chính Giải Mã Tỷ Đô:\n00:00 — Mở đầu: Thực tế đốt 444 USD mỗi giây\n01:10 — Phần 1: Tổ chức phi lợi nhuận năm 2015 viết lại luật chơi\n04:35 — Phần 2: Năm ngày tháng 11/2023 suýt đánh sập đế chế AI\n07:55 — Phần 3: Lò đốt 14 tỷ đô mỗi năm (hơn 90% người dùng miễn phí)\n11:45 — Phần 4: Siêu dự án Stargate & mạng lưới hứa chi 1,4 nghìn tỷ USD\n15:50 — Phần 5: Tiếng vọng bong bóng cáp quang 1999 vs tuổi thọ chip 3 năm\n18:45 — Phần 6: Giờ phán quyết 2027 — Tác nhân AI, Quảng cáo hay Siêu IPO?\n\nXem trọn bộ Series Giải Mã Tỷ Đô: https://www.youtube.com/playlist?list=PLPmFft-WrXDw\n\nLưu ý: Nội dung mang tính báo chí tài chính và giáo dục kiến thức kinh tế, không phải khuyến nghị đầu tư. Video có sử dụng đồ họa và giọng đọc tổng hợp hỗ trợ AI.\n\n#OpenAI #SamAltman #GiaiMaTyDo #TaiChinh #CongNgheAI #Nvidia #SoftBank #PhongSuTaiChinh",
+        "pub_iso": "2026-12-25T06:00:00+07:00",
+        "mp3_rel": "episodes/vn/ep05.mp3",
+        "bytes": 19659589,
+        "duration_sec": 1229
       }
     ]
   }

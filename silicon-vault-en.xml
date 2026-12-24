@@ -8,7 +8,7 @@
     <link>https://www.youtube.com/@siliconvault-i2f</link>
     <language>en-us</language>
     <copyright>&#169; 2026 BTD AI Media</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 08:42:41 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:46:37 +0700</lastBuildDate>
     <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/silicon-vault-en.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Silicon Vault investigates how Big Tech empires, Wall Street deals, and multi-billion-dollar AI bets are actually built — and why they sometimes crash. Researched from public SEC filings, earnings calls, and historical records by BTD AI Media. Educational & historical analysis only — not financial advice.]]></description>
     <itunes:subtitle>Forensic Wall Street &amp; Big Tech Documentaries</itunes:subtitle>
@@ -24,6 +24,34 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>Why OpenAI Burns $14B a Year: The $1.4 Trillion AI Trap</title>
+      <description><![CDATA[Every single second, OpenAI burns an estimated $444 in pure cash — up to $14 billion a year — while signing $1.4 trillion in long-term compute commitments across Microsoft, Oracle, Nvidia, Broadcom, and SoftBank.
+
+In this investigative Silicon Vault financial breakdown:
+00:00 — Cold Open: The -$444/Sec Cash Reality
+01:10 — Act 1: The 2015 Nonprofit That Rewrote Capitalism
+04:35 — Act 2: Five Days in Nov 2023 That Nearly Broke AI
+07:55 — Act 3: Inside the $14B Compute Furnace (>90% Free Users)
+11:45 — Act 4: Project Stargate & The $1.4 Trillion Promissory Web
+15:50 — Act 5: 1999 Telecom Fiber Echo vs. 3-Year Silicon Lifespan
+18:45 — Act 6: The 2027 Reckoning — Agents, Ads, IPO, or Reset
+
+Series Playlist (All Full Documentaries): https://www.youtube.com/playlist?list=PLes6gotg0nUg
+
+Disclaimer: For educational, financial literacy, and documentary journalism purposes only — not investment advice. AI-assisted visual production & synthetic narration disclosed.
+
+#OpenAI #SamAltman #AICrash #SiliconVault #WallStreet #Nvidia #SoftBank #TechDocumentary #Finance]]></description>
+      <pubDate>Fri, 25 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep05</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep05.mp3" length="20086325" type="audio/mpeg" />
+      <itunes:title>Why OpenAI Burns $14B a Year: The $1.4 Trillion AI Trap</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
     <item>
       <title>How Nvidia, OpenAI &amp; CoreWeave Built a $500B AI Debt Loop</title>
       <description><![CDATA[Inside an ordinary New Jersey warehouse sits computer hardware worth more than a Manhattan skyscraper — almost all of it bought with borrowed money.
