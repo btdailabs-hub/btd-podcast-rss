@@ -8,7 +8,7 @@
     <link>https://www.youtube.com/@siliconvault-i2f</link>
     <language>en-us</language>
     <copyright>&#169; 2026 BTD AI Media</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 14:03:40 +0700</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:49:17 +0700</lastBuildDate>
     <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/silicon-vault-en.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Silicon Vault investigates how Big Tech empires, Wall Street deals, and multi-billion-dollar AI bets are actually built — and why they sometimes crash. Researched from public SEC filings, earnings calls, and historical records by BTD AI Media. Educational & historical analysis only — not financial advice.]]></description>
     <itunes:subtitle>Forensic Wall Street &amp; Big Tech Documentaries</itunes:subtitle>
@@ -24,6 +24,39 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[Ep 07] Nvidia's $100B Crisis &amp; 138 'I Don't Recall' Moments Explained Like You're 5</title>
+      <description><![CDATA[Inside Silicon Valley's biggest late-December 2026 crisis: Nvidia CEO Jensen Huang's sudden November resignation and board reinstatement under two weeks later, a $2.5B chip-smuggling indictment tied to Singapore's Megaspeed, 138 'I don't recall' answers in closed-door Congressional transcripts, and Financial Times' bombshell report on PwC.
+
+In [Ep 07] of Silicon Vault (2D Cartoon Explainer + 6 Public Case Clues), we break down every piece in plain English:
+00:00 — The $100B Governance Storm
+02:05 — Clue 1/6 (Chapter 1): The Two-Week Resignation, Reinstatement & Flat Org Chart
+06:15 — Clue 2/6 (Chapter 2): The $2.5B Semiconductor Smuggling Indictment
+10:05 — Clue 3/6 (Chapter 3): Senate Banking Hearings & 138 'I Don't Recall' Moments
+13:55 — Clues 4 & 5/6 (Chapter 4): Financial Times PwC Report, NY AG Probe & Shareholder Suits
+17:10 — Clue 6/6 (Chapter 5): Emergency Overhaul, Chief Compliance Officer & $100B Fortune
+
+Watch the full Silicon Vault Series: https://www.youtube.com/playlist?list=PLes6gotg0nUg
+
+Disclaimer: This video is for financial education and public-affairs commentary only, not investment or legal advice. All facts are attributed to public Congressional records, unsealed federal indictments, and major news reporting as of December 2026.
+
+Sources:
+- Financial Times (Late Dec 2026 — PwC CEO Paul Griggs & Nvidia retreat reporting)
+- The Guardian (Dec 2026 — 138 'I don't recall' closed-door Congressional transcript)
+- TechCrunch (Nov–Dec 2026 — Senate hearings, reinstatement, foreign national disclosures)
+- CNN, Forbes, Britannica, The Independent, Los Angeles Times, Futurism, The Edge Malaysia
+
+#Nvidia #JensenHuang #SiliconVault #ExplainedLikeYoure5 #Ep07 #Tech #Finance]]></description>
+      <pubDate>Sun, 27 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep07</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep07.mp3" length="19428039" type="audio/mpeg" />
+      <itunes:title>[Ep 07] Nvidia's $100B Crisis &amp; 138 'I Don't Recall' Moments Explained Like You're 5</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
     <item>
       <title>[Ep 06] The $32B FTX Scam, Explained Like You're 5</title>
       <description><![CDATA[How did a 30-year-old playing League of Legends during a $210M Sequoia Capital pitch build a $32 billion crypto empire — and lose all of it in just 72 hours?
