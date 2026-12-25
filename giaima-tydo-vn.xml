@@ -8,7 +8,7 @@
     <link>https://www.youtube.com/@giaimatydo-z6s</link>
     <language>vi</language>
     <copyright>&#169; 2026 BTD AI Media</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 07:49:17 +0700</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:35:52 +0700</lastBuildDate>
     <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/giaima-tydo-vn.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Giải Mã Tỷ Đô là chuỗi phóng sự điều tra chuyên sâu về các thương vụ tỷ đô, đế chế công nghệ Thung lũng Silicon và những cú sập lịch sử trên Phố Wall. Biên tập từ báo cáo tài chính công khai và dữ liệu thị trường bởi BTD AI Media. Chỉ mang tính giáo dục — không phải lời khuyên đầu tư.]]></description>
     <itunes:subtitle>Phóng Sự Điều Tra Tài Chính &amp; Công Nghệ Toàn Cầu</itunes:subtitle>
@@ -24,6 +24,39 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[Tập 07] Bê Bối Rúng Động Nvidia: 138 Lần 'Tôi Không Nhớ' &amp; Cú Sốc Trăm Tỷ Đô</title>
+      <description><![CDATA[Cơn địa chấn nóng nhất Thung lũng Silicon cuối tháng 12/2026: CEO Nvidia Jensen Huang đột ngột từ chức giữa tháng 11 rồi được phục chức chưa đầy 2 tuần sau, đối mặt phiên điều trần căng thẳng tại Thượng viện Mỹ với 138 câu trả lời 'Tôi không nhớ' trong phiên họp kín, cáo trạng đường dây tuồn chip 2,5 tỷ USD và tiết lộ mới của Financial Times về hãng kiểm toán PwC!
+
+Trong [Tập 07] Giải Mã Tỷ Đô (Hoạt họa 2D Giải thích cực dễ hiểu + 6 Manh Mối Điều Tra), Thám Tử Giáo Sư Tỷ Đô bóc tách từng mảnh ghép sự thật:
+00:00 — Mở đầu: Cú sốc từ chức, phục chức & 138 lần 'Tôi không nhớ'
+02:10 — Manh mối 1/6 (Chương 1): 2 tuần đảo ngược ghế CEO & cấu trúc phẳng không có COO
+06:30 — Manh mối 2/6 (Chương 2): Cáo trạng $2,5 tỷ buôn lậu chip & bài toán truy vết GPU
+10:15 — Manh mối 3/6 (Chương 3): Sân khấu Thượng viện Mỹ & biên bản họp kín tháng 12/2026
+14:10 — Manh mối 4 & 5/6 (Chương 4): Phóng sự Financial Times về PwC & Tổng Chưởng lý New York
+17:20 — Manh mối 6/6 (Chương 5): Tuyển Giám đốc Tuân thủ đầu tiên & câu chuyện gia sản $100 tỷ
+
+Xem trọn bộ Series Giải Mã Tỷ Đô: https://www.youtube.com/playlist?list=PLPmFft-WrXDw
+
+Miễn trừ trách nhiệm: Nội dung mang tính giáo dục kinh tế, quản trị doanh nghiệp và thông tin báo chí công khai, không phải khuyến nghị đầu tư hay kết luận pháp lý. Mọi tình tiết đều trích dẫn theo tường thuật công khai của báo chí quốc tế và hồ sơ Quốc hội/Tòa án Mỹ tính đến tháng 12/2026.
+
+Nguồn tham khảo chính:
+- Financial Times (Late Dec 2026 — Nvidia / PwC CEO Paul Griggs report)
+- The Guardian (Dec 2026 — Closed-door Congressional transcripts, 138 'I don't recall')
+- TechCrunch (Nov–Dec 2026 — Senate hearings, foreign national disclosures, board reinstatement)
+- CNN Business, Forbes, Britannica, Independent, Los Angeles Times, Futurism, The Edge Malaysia
+
+#GiaiMaTyDo #Nvidia #JensenHuang #Tap07 #GiaiThichDeHieu #TaiChinh #CongNgheAI]]></description>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep07</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep07.mp3" length="19350299" type="audio/mpeg" />
+      <itunes:title>[Tập 07] Bê Bối Rúng Động Nvidia: 138 Lần 'Tôi Không Nhớ' &amp; Cú Sốc Trăm Tỷ Đô</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
     <item>
       <title>[Tập 06] Vụ Lừa Đảo 32 Tỷ Đô Của FTX — Giải Thích Như Cho Trẻ 5 Tuổi</title>
       <description><![CDATA[Làm sao một thanh niên 30 tuổi tóc xù, mặc quần đùi, vừa họp gọi vốn hàng trăm triệu đô vừa chơi game Liên Minh Huyền Thoại... lại dựng nên đế chế 32 tỷ USD rồi làm bốc hơi sạch toàn bộ chỉ trong đúng 72 giờ?
