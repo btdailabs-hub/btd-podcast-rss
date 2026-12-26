@@ -8,7 +8,7 @@
     <link>https://www.youtube.com/@giaimatydo-z6s</link>
     <language>vi</language>
     <copyright>&#169; 2026 BTD AI Media</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 09:30:46 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:44:45 +0700</lastBuildDate>
     <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/giaima-tydo-vn.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Giải Mã Tỷ Đô là chuỗi phóng sự điều tra chuyên sâu về các thương vụ tỷ đô, đế chế công nghệ Thung lũng Silicon và những cú sập lịch sử trên Phố Wall. Biên tập từ báo cáo tài chính công khai và dữ liệu thị trường bởi BTD AI Media. Chỉ mang tính giáo dục — không phải lời khuyên đầu tư.]]></description>
     <itunes:subtitle>Phóng Sự Điều Tra Tài Chính &amp; Công Nghệ Toàn Cầu</itunes:subtitle>
@@ -24,6 +24,38 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>Vì Sao Phố Wall Đang Xả Cổ Phiếu Công Nghệ? 5 Dấu Hiệu | Tập 08</title>
+      <description><![CDATA[Sóng ngầm nóng nhất Phố Wall cuối tháng 12/2026: Các quỹ phòng hộ âm thầm hạ đòn bẩy và xả cổ phiếu công nghệ, còn Warren Buffett đưa kho tiền mặt & trái phiếu Kho bạc của Berkshire Hathaway lên gần 400 tỷ USD — trong khi Big Tech đốt tới 600–700 tỷ USD/năm xây trung tâm dữ liệu AI!
+
+Trong [Tập 08] Giải Mã Tỷ Đô (Hoạt họa 2D v6.3 Giải thích cực dễ hiểu + 5 Dấu hiệu Báo động), Thám Tử Giáo Sư Tỷ Đô bóc tách từng dấu hiệu trước mọi cú sập:
+00:00 — Mở đầu: Vì sao tiền lớn rút quân & kho tiền mặt ~$400B của Buffett?
+02:05 — Dấu hiệu 1/5 (Chương 1): Hóa đơn CapEx $600–$700 tỷ/năm & quả bom khấu hao chip AI
+06:10 — Dấu hiệu 2/5 (Chương 2): Quỹ phòng hộ cắt đòn bẩy & định giá Shiller CAPE Top 3 trong 100 năm
+10:15 — Dấu hiệu 3/5 (Chương 3): Vòng lặp tài chính khép kín & cảnh báo của Michael Burry
+14:00 — Dấu hiệu 4/5 (Chương 4): Bóng ma năm 2000 — Cisco rơi -85% & bài học Global Crossing
+17:20 — Dấu hiệu 5/5 (Chương 5): Vì sao 2026 KHÔNG giống hoàn toàn 2000? Kịch bản 'túi khí' thanh lọc!
+
+Xem trọn bộ Series Giải Mã Tỷ Đô: https://www.youtube.com/playlist?list=PLPmFft-WrXDw
+
+Miễn trừ trách nhiệm: Nội dung nhằm mục đích giáo dục kiến thức tài chính, lịch sử thị trường và phân tích thông tin công khai, KHÔNG phải lời khuyên đầu tư hay khuyến nghị mua/bán bất kỳ cổ phiếu nào.
+
+Nguồn tham khảo chính:
+- Berkshire Hathaway Quarterly 10-Q Filings & Shiller CAPE Historical Dataset
+- Nasdaq, Bloomberg, Financial Times & Prime Brokerage Equity Flow Reports
+- Archival Market History: Cisco Systems (2000–2002), Global Crossing (2001–2002), Nasdaq Composite 2000 Peak
+
+#GiaiMaTyDo #PhoWall #CoPhieuCongNghe #BongBongAI #WarrenBuffett #Tap08]]></description>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep08</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep08.mp3" length="19456878" type="audio/mpeg" />
+      <itunes:title>Vì Sao Phố Wall Đang Xả Cổ Phiếu Công Nghệ? 5 Dấu Hiệu | Tập 08</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
     <item>
       <title>[Tập 07] Bê Bối Rúng Động Nvidia: 138 Lần 'Tôi Không Nhớ' &amp; Cú Sốc Trăm Tỷ Đô</title>
       <description><![CDATA[Cơn địa chấn nóng nhất Thung lũng Silicon cuối tháng 12/2026: CEO Nvidia Jensen Huang đột ngột từ chức giữa tháng 11 rồi được phục chức chưa đầy 2 tuần sau, đối mặt phiên điều trần căng thẳng tại Thượng viện Mỹ với 138 câu trả lời 'Tôi không nhớ' trong phiên họp kín, cáo trạng đường dây tuồn chip 2,5 tỷ USD và tiết lộ mới của Financial Times về hãng kiểm toán PwC!
