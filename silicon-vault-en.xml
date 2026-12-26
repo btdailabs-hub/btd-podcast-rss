@@ -8,7 +8,7 @@
     <link>https://www.youtube.com/@siliconvault-i2f</link>
     <language>en-us</language>
     <copyright>&#169; 2026 BTD AI Media</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 08:35:52 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:30:46 +0700</lastBuildDate>
     <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/silicon-vault-en.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Silicon Vault investigates how Big Tech empires, Wall Street deals, and multi-billion-dollar AI bets are actually built — and why they sometimes crash. Researched from public SEC filings, earnings calls, and historical records by BTD AI Media. Educational & historical analysis only — not financial advice.]]></description>
     <itunes:subtitle>Forensic Wall Street &amp; Big Tech Documentaries</itunes:subtitle>
@@ -24,6 +24,38 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>Why Wall Street Is Selling Tech Stocks: 5 Crash Signs | Ep 08</title>
+      <description><![CDATA[Wall Street's quiet late-2026 shift: global hedge funds are cutting tech exposure and lowering net leverage, while Warren Buffett's Berkshire Hathaway sits near a record $370B–$400B cash fortress — right as Big Tech hyperscalers push annual AI data-center CapEx toward $600B–$700B!
+
+In Episode 08 of Silicon Vault (2D Cartoon Explainer + 5 Wall Street Warning Signs), we break down what always happens before major tech shakeouts in plain English:
+00:00 — The Quiet Exit: Hedge Funds Selling & Buffett's ~$400B Cash Pile
+02:05 — Sign 1/5 (Chapter 1): The $600B–$700B CapEx Bill & GPU Depreciation Time Bomb
+06:10 — Sign 2/5 (Chapter 2): Institutional Rotation & Historic Shiller CAPE Extremes
+10:15 — Sign 3/5 (Chapter 3): Circular AI Financing & Michael Burry's 1999 Parallel
+14:00 — Sign 4/5 (Chapter 4): The Ghost of 2000 — Cisco's -85% Crash & Dark Fiber
+17:20 — Sign 5/5 (Chapter 5): Why 2026 Is NOT 2000 (Air-Pocket Shakeout vs Total Collapse)
+
+Watch the full Silicon Vault Series: https://www.youtube.com/playlist?list=PLes6gotg0nUg
+
+Disclaimer: This video is strictly for financial education and historical market commentary, NOT personal investment advice or a recommendation to buy or sell any security.
+
+Sources:
+- Berkshire Hathaway Public SEC 10-Q Filings & Shiller CAPE Dataset
+- Nasdaq, Financial Times, Bloomberg & Institutional Prime Brokerage Flow Data
+- Historical Archives: Cisco Systems (2000–2002), Global Crossing (2001–2002), Dot-Com Crash
+
+#WallStreet #TechStocks #AIBubble #WarrenBuffett #SiliconVault #Ep08]]></description>
+      <pubDate>Wed, 30 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep08</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep08.mp3" length="19456878" type="audio/mpeg" />
+      <itunes:title>Why Wall Street Is Selling Tech Stocks: 5 Crash Signs | Ep 08</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
     <item>
       <title>[Ep 07] Nvidia's $100B Crisis &amp; 138 'I Don't Recall' Moments Explained Like You're 5</title>
       <description><![CDATA[Inside Silicon Valley's biggest late-December 2026 crisis: Nvidia CEO Jensen Huang's sudden November resignation and board reinstatement under two weeks later, a $2.5B chip-smuggling indictment tied to Singapore's Megaspeed, 138 'I don't recall' answers in closed-door Congressional transcripts, and Financial Times' bombshell report on PwC.

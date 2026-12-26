@@ -71,6 +71,16 @@
         "mp3_rel": "episodes/en/ep07.mp3",
         "bytes": 19428039,
         "duration_sec": 1214
+      },
+      {
+        "ep_num": 8,
+        "guid": "btd-ai-media-silicon-vault-en-ep08",
+        "title": "Why Wall Street Is Selling Tech Stocks: 5 Crash Signs | Ep 08",
+        "description": "Wall Street's quiet late-2026 shift: global hedge funds are cutting tech exposure and lowering net leverage, while Warren Buffett's Berkshire Hathaway sits near a record $370B–$400B cash fortress — right as Big Tech hyperscalers push annual AI data-center CapEx toward $600B–$700B!\n\nIn Episode 08 of Silicon Vault (2D Cartoon Explainer + 5 Wall Street Warning Signs), we break down what always happens before major tech shakeouts in plain English:\n00:00 — The Quiet Exit: Hedge Funds Selling & Buffett's ~$400B Cash Pile\n02:05 — Sign 1/5 (Chapter 1): The $600B–$700B CapEx Bill & GPU Depreciation Time Bomb\n06:10 — Sign 2/5 (Chapter 2): Institutional Rotation & Historic Shiller CAPE Extremes\n10:15 — Sign 3/5 (Chapter 3): Circular AI Financing & Michael Burry's 1999 Parallel\n14:00 — Sign 4/5 (Chapter 4): The Ghost of 2000 — Cisco's -85% Crash & Dark Fiber\n17:20 — Sign 5/5 (Chapter 5): Why 2026 Is NOT 2000 (Air-Pocket Shakeout vs Total Collapse)\n\nWatch the full Silicon Vault Series: https://www.youtube.com/playlist?list=PLes6gotg0nUg\n\nDisclaimer: This video is strictly for financial education and historical market commentary, NOT personal investment advice or a recommendation to buy or sell any security.\n\nSources:\n- Berkshire Hathaway Public SEC 10-Q Filings & Shiller CAPE Dataset\n- Nasdaq, Financial Times, Bloomberg & Institutional Prime Brokerage Flow Data\n- Historical Archives: Cisco Systems (2000–2002), Global Crossing (2001–2002), Dot-Com Crash\n\n#WallStreet #TechStocks #AIBubble #WarrenBuffett #SiliconVault #Ep08",
+        "pub_iso": "2026-12-30T17:00:00+07:00",
+        "mp3_rel": "episodes/en/ep08.mp3",
+        "bytes": 19456878,
+        "duration_sec": 1216
       }
     ],
     "vn": [
