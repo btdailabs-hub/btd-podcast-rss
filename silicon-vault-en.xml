@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Silicon Vault</title>
+    <link>https://www.youtube.com/@siliconvault-i2f</link>
+    <language>en-us</language>
+    <copyright>&#169; 2026 BTD AI Media</copyright>
+    <lastBuildDate>Sat, 02 Jan 2027 08:21:36 +0700</lastBuildDate>
+    <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/silicon-vault-en.xml" rel="self" type="application/rss+xml" />
+    <description><![CDATA[Silicon Vault investigates how Big Tech empires, Wall Street deals, and multi-billion-dollar AI bets are actually built — and why they sometimes crash. Researched from public SEC filings, earnings calls, and historical records by BTD AI Media. Educational & historical analysis only — not financial advice.]]></description>
+    <itunes:subtitle>Forensic Wall Street &amp; Big Tech Documentaries</itunes:subtitle>
+    <itunes:author>BTD AI Media</itunes:author>
+    <itunes:summary><![CDATA[Silicon Vault investigates how Big Tech empires, Wall Street deals, and multi-billion-dollar AI bets are actually built — and why they sometimes crash. Researched from public SEC filings, earnings calls, and historical records by BTD AI Media. Educational & historical analysis only — not financial advice.]]></itunes:summary>
+    <itunes:owner>
+      <itunes:name>BTD AI Media</itunes:name>
+      <itunes:email>btd.ailabs@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    <itunes:category text="Business">
+      <itunes:category text="Investing" />
+    </itunes:category>
+    <item>
+      <title>Claude's Hidden Tracking Scandal: $65B Risk? | Ep 13</title>
+      <description><![CDATA[In early January 2027, Axios and independent researchers uncovered a fast-growing trust crisis at $65B+ AI giant Anthropic: hidden device-checking and tracking code inside Claude's desktop and web apps that checked user security settings, screen locks, keystroke patterns, VPN usage, and even leaked chat titles to third-party vendor Sift!
+
+Explained Like You're 5 in 5 forensic clues: what the hidden code actually inspected on users' computers, why Anthropic's CTO issued a public apology blaming an anti-fraud test ('Umber Finch'), how rival AI model distillation and a $400B profit squeeze pushed AI labs into aggressive monitoring, why class-action lawsuits (*Pokala v. Anthropic* & *Munaim v. Anthropic*) landed immediately in California federal court, and three practical privacy rules for AI users and investors in 2027.
+
+5 Clues Investigated:
+00:00 — Cold Open: The Hidden Code Inside Claude & Axios Investigation
+04:00 — Clue 1/5: What Users Found Inside the Desktop App
+08:00 — Clue 2/5: 'Umber Finch', Sift & The Public Apology
+12:00 — Clue 3/5: The $400B Profit Squeeze & Model Distillation War
+16:00 — Clue 4/5: Class-Action Lawsuits & The Trust Deficit
+19:00 — Clue 5/5: 3 Practical Safeguards for Your Data & Money in 2027
+
+Watch the full Silicon Vault Series: https://www.youtube.com/playlist?list=PLes6gotg0nUg
+Free US Seller & 1099 Margin Calculator (by BTD Group): https://marginpilot.btdgroup.vn
+
+Disclaimer: This video is strictly for financial education, tech-economics analysis, and public-record commentary based on verified news reporting — NOT financial, investment, or legal advice.
+Sources: Axios (Jan 2027), Business Insider (Dec 2026 - Jan 2027), U.S. District Court Northern District of California filings (Pokala v. Anthropic, Munaim v. Anthropic), Anthropic Public Statements & Engineering Apologies, CrowdStrike & Cybersecurity Analyst Commentary, S&P Global Market Intelligence.
+
+If you learned something new, tap Hype to help Silicon Vault reach more viewers!
+#SiliconVault #Anthropic #ClaudeAI #AITechFinance #WallStreet #Ep13]]></description>
+      <pubDate>Fri, 08 Jan 2027 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep13</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep13.mp3" length="19553009" type="audio/mpeg" />
+      <itunes:title>Claude's Hidden Tracking Scandal: $65B Risk? | Ep 13</itunes:title>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>NSA's Urgent AI Warning: Are Banks Safe? | Ep 12</title>
+      <description><![CDATA[In late December 2026, two cyber shocks collided in Silicon Valley and Washington: The New York Times reported an urgent NSA warning about AI discovering mathematical shortcuts against the encryption guarding messaging apps, web traffic, and banking — right after NPR revealed a Christmas Eve/Christmas Day breach targeting a Google cloud testing environment for Gemini 4 Hydrogen and Carbon!
+
+Explained Like You're 5 in 5 forensic clues: how a single invisible math padlock protects $100+ trillion in global payments, why Wall Street didn't expect encryption shortcuts before quantum computers, what actually happened inside Google's isolated test sandbox, how banks and Big Tech are racing to deploy NIST Post-Quantum Cryptography (FIPS 203/204), and three practical security habits for 2027.
+
+5 Clues Investigated:
+00:00 — Cold Open: The NSA AI Warning & Christmas Cloud Breach
+04:00 — Clue 1/5: The Invisible Paint-Mixing Padlock Guarding Every Bank
+08:00 — Clue 2/5: Why AI Math Shortcuts Scared Security Agencies
+12:00 — Clue 3/5: Inside the Christmas Google Gemini 4 Test-Sandbox Breach
+16:00 — Clue 4/5: The $100B Post-Quantum Lock Replacement Race
+19:00 — Clue 5/5: How Everyday Users & Investors Stay Protected in 2027
+
+Watch the full Silicon Vault Series: https://www.youtube.com/playlist?list=PLes6gotg0nUg
+Free US Seller & 1099 Margin Calculator (by BTD Group): https://marginpilot.btdgroup.vn
+
+Disclaimer: This video is strictly for financial education, cybersecurity economics, and public-record commentary based on verified news reporting — NOT financial, investment, or legal advice, and contains NO hacking instructions.
+Sources: The New York Times (Dec 2026), NPR (Dec 2026), Los Angeles Times, CBS News, NSA Cybersecurity Advisories, NIST Post-Quantum Cryptography Standards (FIPS 203/204/205), Google Security Blog Statements (Heather Adkins & Chris Betz), Anthropic & OpenAI Cryptography Disclosures, Bloomberg, Wall Street Journal.
+
+If you learned something new, tap Hype to help Silicon Vault reach more viewers!
+#SiliconVault #NSA #AICybersecurity #PostQuantum #WallStreet #TechFinance #Ep12]]></description>
+      <pubDate>Wed, 06 Jan 2027 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep12</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep12.mp3" length="19553009" type="audio/mpeg" />
+      <itunes:title>NSA's Urgent AI Warning: Are Banks Safe? | Ep 12</itunes:title>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>The $410B AI War: How Giants Steal Secrets | Ep 10</title>
+      <description><![CDATA[S&P Global Market Intelligence just revealed the jaw-dropping scorecard of 2026: investors poured a record $410.24 billion into AI startups across just 82 mega-rounds — with OpenAI ($122B) and Anthropic ($65B) capturing 46% of all global venture capital!
+
+Yet behind closed doors, Silicon Valley is locked in an all-out war over model distillation, scraped data, and $100B+ compute vaults. Explained Like You're 5 in 5 forensic clues: how a rival can copy a billion-dollar AI teacher for pennies, why Wall Street is nervous about copyright & legal exposure, and who still holds the moat heading into 2027.
+
+5 Clues Investigated:
+00:00 — Cold Open: $410.24 Billion & The Billion-Dollar Copycat Paradox
+04:00 — Clue 1/5: Inside the $122B + $65B Mega-Round Money Machine
+08:00 — Clue 2/5: 'Model Distillation' Explained Like Lemonade Stand Recipes
+12:00 — Clue 3/5: Scraped Data, Fair Use & Multi-Billion Dollar Courtroom Battles
+16:00 — Clue 4/5: Why Silicon Chips & Electricity Are Harder to Copy Than Weights
+19:00 — Clue 5/5: Commoditized Brains vs Real Cash Flow — Who Survives 2027?
+
+Watch the full Silicon Vault Series: https://www.youtube.com/playlist?list=PLes6gotg0nUg
+Free US Seller & 1099 Margin Calculator (by BTD Group): https://marginpilot.btdgroup.vn
+
+Disclaimer: This video is strictly for financial education, technology commentary, and public-record analysis — NOT investment or legal advice.
+Sources: S&P Global Market Intelligence 2026 Venture Report, Public SEC 10-K/S-1 Filings, US Court Public Dockets, Stanford HAI AI Index, Bloomberg.
+
+#SiliconVault #AIWar #OpenAI #Anthropic #WallStreet #TechEconomics #Ep10]]></description>
+      <pubDate>Sat, 02 Jan 2027 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep10</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep10.mp3" length="19553009" type="audio/mpeg" />
+      <itunes:title>The $410B AI War: How Giants Steal Secrets | Ep 10</itunes:title>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>The $9B Theranos Plot Twist: 28M Missing Files? | Ep 11</title>
+      <description><![CDATA[On December 29, 2026, a quiet San Jose federal courtroom exploded with a shocking twist in the $9 billion Theranos saga: Elizabeth Holmes' defense team claimed 28 MILLION hidden lab files could change everything — while prosecutors fired back calling it a repackaged stunt, and her partner Billy Evans showed up while leading his own new blood-testing startup!
+
+Explained Like You're 5 in 5 forensic clues: how a single drop of blood convinced Wall Street legends and U.S. generals to hand over nearly $1 billion, what happened inside the secret commercial lab, what those 28 million database records actually are, and why Silicon Valley keeps falling for the 'fake it till you make it' trap heading into 2027.
+
+5 Clues Investigated:
+00:00 — Cold Open: December 29, 2026 & The 28 Million File Bombshell
+04:00 — Clue 1/5: The $9 Billion Dream Built on One Tiny Drop of Blood
+08:00 — Clue 2/5: Inside the Lab — Commercial Machines & The Whistleblower War
+12:00 — Clue 3/5: How Henry Kissinger, Rupert Murdoch & Walgreens Missed the Red Flags
+16:00 — Clue 4/5: The December 29 Courtroom Twist & The 28 Million File Fight
+19:00 — Clue 5/5: Haemanthus & Why Silicon Valley's Biggest Trap Never Dies
+
+Watch the full Silicon Vault Series: https://www.youtube.com/playlist?list=PLes6gotg0nUg
+Free US Seller & 1099 Margin Calculator (by BTD Group): https://marginpilot.btdgroup.vn
+
+Disclaimer: This video is strictly for financial education, technology history, and public-record analysis based on federal court dockets and verified news reports — NOT legal, medical, or investment advice.
+Sources: U.S. District Court Northern District of California Public Dockets (Dec 29, 2026 Hearing), SEC Civil Complaint (2018), DOJ Trial Transcripts, CNN Business, CBS News, The Guardian, Wall Street Journal, Bloomberg, Stanford HAI/Biotech Archives, San Francisco Standard.
+
+#SiliconVault #Theranos #ElizabethHolmes #SiliconValley #WallStreet #TechScandal #Ep11]]></description>
+      <pubDate>Sat, 02 Jan 2027 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep11</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep11.mp3" length="19553009" type="audio/mpeg" />
+      <itunes:title>The $9B Theranos Plot Twist: 28M Missing Files? | Ep 11</itunes:title>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>How ChatGPT Beat Facebook &amp; Triggered a $500B AI Panic | Ep 09</title>
+      <description><![CDATA[December 2026 Google Year-in-Search just confirmed a historic shift: ChatGPT surged to 1.4 billion US searches (#4 overall in America), officially passing Facebook — right as Wall Street panicked over $500B+ in AI data center spending and silver/gold safe-haven searches spiked!
+
+Explained Like You're 5 in 5 investigative clues: why winning billions of AI users actually squeezes Big Tech profit margins, why analysts call Nvidia the 'Central Bank of AI', and who really wins the 2027 shakeout.
+
+5 Clues Covered:
+00:00 — Cold Open: 1.4 Billion Searches & The $500B Paradox
+04:00 — Clue 1/5: How ChatGPT Stole the Front Door of the Internet
+08:00 — Clue 2/5: Why Every AI Query Costs 10x More Than Classic Search
+12:00 — Clue 3/5: Nvidia, Power Grids & The Data Center Bottleneck
+16:00 — Clue 4/5: Why Smart Money Rotated Into Silver, Gold & Cash
+19:00 — Clue 5/5: Bubble or New Electricity? Who Wins in 2027
+
+Free US Seller & 1099 Margin Calculator (by BTD Group): https://marginpilot.btdgroup.vn
+Disclaimer: Educational & historical market analysis only — NOT financial or investment advice.
+Sources: Google Year in Search 2026, SEC 10-K filings, Federal Reserve Economic Data (FRED), Bloomberg, IEA.
+
+#SiliconVault #ChatGPT #Nvidia #WallStreet #AIBubble #TechEconomics #Ep09]]></description>
+      <pubDate>Fri, 01 Jan 2027 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep09</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep09.mp3" length="22197855" type="audio/mpeg" />
+      <itunes:title>How ChatGPT Beat Facebook &amp; Triggered a $500B AI Panic | Ep 09</itunes:title>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>23:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>Why Wall Street Is Selling Tech Stocks: 5 Crash Signs | Ep 08</title>
+      <description><![CDATA[Wall Street's quiet late-2026 shift: global hedge funds are cutting tech exposure and lowering net leverage, while Warren Buffett's Berkshire Hathaway sits near a record $370B–$400B cash fortress — right as Big Tech hyperscalers push annual AI data-center CapEx toward $600B–$700B!
+
+In Episode 08 of Silicon Vault (2D Cartoon Explainer + 5 Wall Street Warning Signs), we break down what always happens before major tech shakeouts in plain English:
+00:00 — The Quiet Exit: Hedge Funds Selling & Buffett's ~$400B Cash Pile
+02:05 — Sign 1/5 (Chapter 1): The $600B–$700B CapEx Bill & GPU Depreciation Time Bomb
+06:10 — Sign 2/5 (Chapter 2): Institutional Rotation & Historic Shiller CAPE Extremes
+10:15 — Sign 3/5 (Chapter 3): Circular AI Financing & Michael Burry's 1999 Parallel
+14:00 — Sign 4/5 (Chapter 4): The Ghost of 2000 — Cisco's -85% Crash & Dark Fiber
+17:20 — Sign 5/5 (Chapter 5): Why 2026 Is NOT 2000 (Air-Pocket Shakeout vs Total Collapse)
+
+Watch the full Silicon Vault Series: https://www.youtube.com/playlist?list=PLes6gotg0nUg
+
+Disclaimer: This video is strictly for financial education and historical market commentary, NOT personal investment advice or a recommendation to buy or sell any security.
+
+Sources:
+- Berkshire Hathaway Public SEC 10-Q Filings & Shiller CAPE Dataset
+- Nasdaq, Financial Times, Bloomberg & Institutional Prime Brokerage Flow Data
+- Historical Archives: Cisco Systems (2000–2002), Global Crossing (2001–2002), Dot-Com Crash
+
+#WallStreet #TechStocks #AIBubble #WarrenBuffett #SiliconVault #Ep08]]></description>
+      <pubDate>Wed, 30 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep08</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep08.mp3" length="19456878" type="audio/mpeg" />
+      <itunes:title>Why Wall Street Is Selling Tech Stocks: 5 Crash Signs | Ep 08</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>[Ep 07] Nvidia's $100B Crisis &amp; 138 'I Don't Recall' Moments Explained Like You're 5</title>
+      <description><![CDATA[Inside Silicon Valley's biggest late-December 2026 crisis: Nvidia CEO Jensen Huang's sudden November resignation and board reinstatement under two weeks later, a $2.5B chip-smuggling indictment tied to Singapore's Megaspeed, 138 'I don't recall' answers in closed-door Congressional transcripts, and Financial Times' bombshell report on PwC.
+
+In [Ep 07] of Silicon Vault (2D Cartoon Explainer + 6 Public Case Clues), we break down every piece in plain English:
+00:00 — The $100B Governance Storm
+02:05 — Clue 1/6 (Chapter 1): The Two-Week Resignation, Reinstatement & Flat Org Chart
+06:15 — Clue 2/6 (Chapter 2): The $2.5B Semiconductor Smuggling Indictment
+10:05 — Clue 3/6 (Chapter 3): Senate Banking Hearings & 138 'I Don't Recall' Moments
+13:55 — Clues 4 & 5/6 (Chapter 4): Financial Times PwC Report, NY AG Probe & Shareholder Suits
+17:10 — Clue 6/6 (Chapter 5): Emergency Overhaul, Chief Compliance Officer & $100B Fortune
+
+Watch the full Silicon Vault Series: https://www.youtube.com/playlist?list=PLes6gotg0nUg
+
+Disclaimer: This video is for financial education and public-affairs commentary only, not investment or legal advice. All facts are attributed to public Congressional records, unsealed federal indictments, and major news reporting as of December 2026.
+
+Sources:
+- Financial Times (Late Dec 2026 — PwC CEO Paul Griggs & Nvidia retreat reporting)
+- The Guardian (Dec 2026 — 138 'I don't recall' closed-door Congressional transcript)
+- TechCrunch (Nov–Dec 2026 — Senate hearings, reinstatement, foreign national disclosures)
+- CNN, Forbes, Britannica, The Independent, Los Angeles Times, Futurism, The Edge Malaysia
+
+#Nvidia #JensenHuang #SiliconVault #ExplainedLikeYoure5 #Ep07 #Tech #Finance]]></description>
+      <pubDate>Sun, 27 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep07</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep07.mp3" length="19428039" type="audio/mpeg" />
+      <itunes:title>[Ep 07] Nvidia's $100B Crisis &amp; 138 'I Don't Recall' Moments Explained Like You're 5</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>[Ep 06] The $32B FTX Scam, Explained Like You're 5</title>
+      <description><![CDATA[How did a 30-year-old playing League of Legends during a $210M Sequoia Capital pitch build a $32 billion crypto empire — and lose all of it in just 72 hours?
+
+In [Ep 06] of Silicon Vault, we break down the entire Sam Bankman-Fried & FTX scandal in plain English, explained like you're 5: from the $1M-a-day Japanese Bitcoin arbitrage pipeline and the $40M Bahamas penthouse, to the secret 'allow_negative' code backdoor draining $8 billion of customer funds, CZ's fateful tweet, and the 25-year federal prison sentence.
+
+Chapters:
+00:00 — $32 Billion Vanished in 72 Hours
+01:05 — Chapter 1: Math Genius or Reckless Gambler?
+05:45 — Chapter 2: The Cargo-Shorts Billionaire Illusion
+10:15 — Chapter 3: The Secret $8 Billion Backdoor & FTT
+14:40 — Chapter 4: 72 Hours to Total Collapse
+17:50 — Chapter 5: The Trial of the Century & 3 Rules to Protect Your Money
+
+Watch the full Silicon Vault Series: https://www.youtube.com/playlist?list=PLes6gotg0nUg
+
+Disclaimer: This video is for financial education and entertainment only, not financial or legal advice. All facts are compiled from public filings in United States v. Samuel Bankman-Fried (SDNY), Delaware Chapter 11 bankruptcy filings, and major journalistic sources.
+
+Sources:
+- U.S. Department of Justice (SDNY Sentencing Release, March 28, 2024)
+- United States v. Samuel Bankman-Fried Trial Transcripts (CourtListener, Oct-Nov 2023)
+- FTX Trading Ltd. Chapter 11 Declaration by John J. Ray III (Nov 2022)
+- CoinDesk (Ian Allison, Nov 2, 2022), Wall Street Journal, Bloomberg, Reuters, Financial Times, CNBC, Forbes, New York Times
+
+#FTX #SamBankmanFried #ExplainedLikeYoure5 #SiliconVault #Finance #Crypto]]></description>
+      <pubDate>Sat, 26 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep06</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep06.mp3" length="23257381" type="audio/mpeg" />
+      <itunes:title>[Ep 06] The $32B FTX Scam, Explained Like You're 5</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>24:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>Why OpenAI Burns $14B a Year: The $1.4 Trillion AI Trap</title>
+      <description><![CDATA[Every single second, OpenAI burns an estimated $444 in pure cash — up to $14 billion a year — while signing $1.4 trillion in long-term compute commitments across Microsoft, Oracle, Nvidia, Broadcom, and SoftBank.
+
+In this investigative Silicon Vault financial breakdown:
+00:00 — Cold Open: The -$444/Sec Cash Reality
+01:10 — Act 1: The 2015 Nonprofit That Rewrote Capitalism
+04:35 — Act 2: Five Days in Nov 2023 That Nearly Broke AI
+07:55 — Act 3: Inside the $14B Compute Furnace (>90% Free Users)
+11:45 — Act 4: Project Stargate & The $1.4 Trillion Promissory Web
+15:50 — Act 5: 1999 Telecom Fiber Echo vs. 3-Year Silicon Lifespan
+18:45 — Act 6: The 2027 Reckoning — Agents, Ads, IPO, or Reset
+
+Series Playlist (All Full Documentaries): https://www.youtube.com/playlist?list=PLes6gotg0nUg
+
+Disclaimer: For educational, financial literacy, and documentary journalism purposes only — not investment advice. AI-assisted visual production & synthetic narration disclosed.
+
+#OpenAI #SamAltman #AICrash #SiliconVault #WallStreet #Nvidia #SoftBank #TechDocumentary #Finance]]></description>
+      <pubDate>Fri, 25 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep05</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep05.mp3" length="20086325" type="audio/mpeg" />
+      <itunes:title>Why OpenAI Burns $14B a Year: The $1.4 Trillion AI Trap</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>How Nvidia, OpenAI &amp; CoreWeave Built a $500B AI Debt Loop</title>
+      <description><![CDATA[Inside an ordinary New Jersey warehouse sits computer hardware worth more than a Manhattan skyscraper — almost all of it bought with borrowed money.
+
+Seven years ago, CoreWeave was three former natural gas traders mining Ethereum beside a pool table. By late 2026, they had borrowed tens of billions using rapidly depreciating Nvidia GPUs as bank collateral — igniting a $500 billion circular financing loop across Nvidia, OpenAI, Meta, Microsoft, Blackstone, and Wall Street's private credit funds.
+
+In this 21-minute investigative documentary, we follow the footnotes inside SEC filings and credit agreements to uncover the 3-year GPU depreciation trap testing AI's half-trillion-dollar wager.
+
+Chapters:
+00:00 — Cold Open: The $50B Warehouse Gamble
+01:05 — Part 1: Three Gas Traders & The Ethereum Crash
+04:30 — Part 2: Turning Silicon Into Wall Street Collateral
+08:30 — Part 3: Inside The $500B Circular Money Loop
+12:45 — Part 4: The 3-Year GPU Depreciation Bomb
+16:30 — Part 5: Hidden Leases, Power Grids & Who Holds The Bag
+19:20 — Part 6: The 2027 Math Test
+
+Previous Investigation — Oracle's $300B AI Cloud Debt Trap: https://www.youtube.com/watch?v=2jmRq3E5AeQ
+Previous Investigation — Nvidia's $3T Denny's Gamble: https://www.youtube.com/watch?v=g0Yd5rRO1KA
+
+#CoreWeave #Nvidia #OpenAI #AIDebt #WallStreet #SiliconVault #BusinessDocumentary #PrivateCredit #TechFinance]]></description>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep04</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep04.mp3" length="19976402" type="audio/mpeg" />
+      <itunes:title>How Nvidia, OpenAI &amp; CoreWeave Built a $500B AI Debt Loop</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>Why Oracle Just Crashed: The $300B AI Cloud Debt Trap</title>
+      <description><![CDATA[In late 2025, Oracle stunned Wall Street with a $300B+ OpenAI & Stargate AI cloud contract, adding $200B+ in market value almost overnight. Months later, reality hit: negative free cash flow, a $95B CapEx surge, credit spread spikes, and a brutal stock sell-off.
+
+Watch our previous deep dives:
+- Episode 02: https://youtu.be/_1vgCTMnTkg
+
+CHAPTERS:
+00:00 The $300B ORCL Sell-Off Shockwave
+00:47 Act 1: The Forgotten Cloud Underdog (1977–2020)
+04:22 Act 2: The $300 Billion Stargate Coup
+08:31 Act 3: The $90 Billion Upfront Cash Trap
+12:39 Act 4: The $135 Billion Debt & CDS Shock
+16:07 Act 5: Inside Oracle's $110B Escape Plan
+19:00 Act 6: The 2027 AI Infrastructure Warning
+
+Subscribe to Silicon Vault for weekly Wall Street & Big Tech forensic documentaries.
+
+Disclosure: AI-assisted voiceover, broadcast data visualizations, and synthetic illustrative footage are used alongside licensed stock imagery for historical and educational journalism. This documentary analyzes public financial filings and market events only and is NOT financial or investment advice.]]></description>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep03</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep03.mp3" length="21259536" type="audio/mpeg" />
+      <itunes:title>Why Oracle Just Crashed: The $300B AI Cloud Debt Trap</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>22:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>How Twitter Went From a $44B Disaster to a $100B+ AI Empire</title>
+      <description><![CDATA[In October 2022, Elon Musk paid $44 billion for a company losing $4M every single day. Within a year, 80% of staff were gone, advertisers fled, and Wall Street slashed its valuation by 79% to $9.4 billion. Yet behind the chaos, burning down the blue bird funded a 200,000-GPU AI supercomputer in 122 days—turning X and xAI into a $100B+ empire.
+
+Watch Episode 01 (Nvidia $3T Story): https://www.youtube.com/watch?v=g0Yd5rRO1KA
+
+Chapters:
+0:00 The $44B Mistake
+0:28 Part 1: The $44 Billion Impulse Tweet
+3:20 Part 2: Burning the House Down (-79% Crash)
+6:50 Part 3: Kill the Bird, Feed the AI (122-Day Colossus)
+10:25 Part 4: The $100B+ Plot Twist & Hidden Lifelines
+15:30 Part 5: Global Regulatory Wars (EU, Brazil & OpenAI Lawsuit)
+18:00 Part 6: The Everything Ecosystem (X Money, Starlink & Optimus)
+
+#ElonMusk #Twitter #xAI #BusinessDocumentary #SiliconVault #AI]]></description>
+      <pubDate>Tue, 22 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep02</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep02.mp3" length="19864807" type="audio/mpeg" />
+      <itunes:title>How Twitter Went From a $44B Disaster to a $100B+ AI Empire</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+    <item>
+      <title>How 3 Guys at Denny's Built a $3 Trillion Empire</title>
+      <description><![CDATA[In 1993, three engineers met at a Denny's diner in San Jose and sketched a company that nearly went bankrupt twice before becoming the $3 trillion backbone of global AI. Educational documentary by Silicon Vault.]]></description>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-silicon-vault-en-ep01</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/en/ep01.mp3" length="8182012" type="audio/mpeg" />
+      <itunes:title>How 3 Guys at Denny's Built a $3 Trillion Empire</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>08:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_silicon_vault_en.jpg" />
+    </item>
+  </channel>
+</rss>

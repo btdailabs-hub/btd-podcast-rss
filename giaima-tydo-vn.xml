@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Giải Mã Tỷ Đô</title>
+    <link>https://www.youtube.com/@giaimatydo-z6s</link>
+    <language>vi</language>
+    <copyright>&#169; 2026 BTD AI Media</copyright>
+    <lastBuildDate>Sat, 02 Jan 2027 08:21:36 +0700</lastBuildDate>
+    <atom:link href="https://btdailabs-hub.github.io/btd-podcast-rss/giaima-tydo-vn.xml" rel="self" type="application/rss+xml" />
+    <description><![CDATA[Giải Mã Tỷ Đô là chuỗi phóng sự điều tra chuyên sâu về các thương vụ tỷ đô, đế chế công nghệ Thung lũng Silicon và những cú sập lịch sử trên Phố Wall. Biên tập từ báo cáo tài chính công khai và dữ liệu thị trường bởi BTD AI Media. Chỉ mang tính giáo dục — không phải lời khuyên đầu tư.]]></description>
+    <itunes:subtitle>Phóng Sự Điều Tra Tài Chính &amp; Công Nghệ Toàn Cầu</itunes:subtitle>
+    <itunes:author>BTD AI Media</itunes:author>
+    <itunes:summary><![CDATA[Giải Mã Tỷ Đô là chuỗi phóng sự điều tra chuyên sâu về các thương vụ tỷ đô, đế chế công nghệ Thung lũng Silicon và những cú sập lịch sử trên Phố Wall. Biên tập từ báo cáo tài chính công khai và dữ liệu thị trường bởi BTD AI Media. Chỉ mang tính giáo dục — không phải lời khuyên đầu tư.]]></itunes:summary>
+    <itunes:owner>
+      <itunes:name>BTD AI Media</itunes:name>
+      <itunes:email>btd.ailabs@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    <itunes:category text="Business">
+      <itunes:category text="Investing" />
+    </itunes:category>
+    <item>
+      <title>Cảnh Báo Từ NSA: AI Đe Dọa Tiền Ngân Hàng? | Tập 12</title>
+      <description><![CDATA[Cuối tháng 12 năm 2026, giới công nghệ và tài chính Mỹ rúng động bởi hai tin nóng liên tiếp: tờ New York Times đưa tin Cơ quan An ninh Quốc gia Mỹ (NSA) phát đi cảnh báo khẩn về việc AI phát hiện điểm yếu toán học trong lớp mã hóa bảo vệ ứng dụng nhắn tin, trình duyệt web và giao dịch ngân hàng — đúng lúc NPR tiết lộ vụ xâm nhập môi trường thử nghiệm đám mây của Google trong dịp Giáng sinh nhắm vào mã nguồn Gemini 4 Hydrogen và Carbon!
+
+Giải thích cực dễ hiểu như cho trẻ 5 tuổi qua 5 manh mối phá án: chiếc khóa toán học vô hình đang bảo vệ hàng trăm nghìn tỷ đô la ra sao, vì sao AI tìm ra đường tắt mà chưa cần máy tính lượng tử, sự thật về vụ xâm nhập sandbox thử nghiệm của Google, cuộc đua trăm tỷ đô nâng cấp khóa Hậu Lượng Tử (NIST FIPS 203/204), và 3 nguyên tắc tự bảo vệ tài khoản an toàn bước sang năm 2027.
+
+5 Manh Mối Chính:
+00:00 — Mở màn: Cảnh báo khẩn từ NSA & Vụ đột nhập đêm Giáng sinh
+04:00 — Manh mối 1/5: Chiếc khóa pha màu bảo vệ mọi tài khoản ngân hàng
+08:00 — Manh mối 2/5: Vì sao AI tìm ra đường tắt toán học gây chấn động?
+12:00 — Manh mối 3/5: Sự thật vụ xâm nhập phòng thử nghiệm Google ngày 24–25/12
+16:00 — Manh mối 4/5: Cuộc đua trăm tỷ đô thay khóa Hậu Lượng Tử toàn cầu
+19:00 — Manh mối 5/5: 3 thói quen bảo vệ tài sản & công việc kinh doanh năm 2027
+
+Xem trọn bộ Series Giải Mã Tỷ Đô: https://www.youtube.com/playlist?list=PLPmFft-WrXDw
+Công cụ tính lãi sàn TMĐT & thuế HKD 2026 miễn phí (BTD Group): https://tinhlaisan.btdgroup.vn
+
+Miễn trừ trách nhiệm: Nội dung nhằm mục đích giáo dục kiến thức tài chính, kinh tế công nghệ và tổng hợp tin tức công khai — KHÔNG phải lời khuyên đầu tư hay hướng dẫn tấn công mạng.
+Nguồn tham khảo chính: The New York Times (12/2026), NPR (12/2026), Los Angeles Times, CBS News, Khuyến cáo An ninh NSA, Chuẩn Mã hóa Hậu Lượng Tử NIST (FIPS 203/204/205), Tuyên bố An ninh Google (Heather Adkins & Chris Betz), Công bố kỹ thuật Anthropic & OpenAI, Bloomberg, Wall Street Journal.
+
+Nếu thấy video hữu ích, bạn nhớ bấm nút Hype để ủng hộ Giải Mã Tỷ Đô nhé!
+#GiaiMaTyDo #NSA #AnNinhMangAI #NganHang #CongNghe2027 #PhoWall #Tap12]]></description>
+      <pubDate>Thu, 07 Jan 2027 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep12</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep12.mp3" length="19553009" type="audio/mpeg" />
+      <itunes:title>Cảnh Báo Từ NSA: AI Đe Dọa Tiền Ngân Hàng? | Tập 12</itunes:title>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>Cú Lật Kèo $9 Tỷ: 28 Triệu Hồ Sơ Bí Mật | Tập 11</title>
+      <description><![CDATA[Ngày 29 tháng 12 năm 2026, phòng xử án liên bang tại San Jose, California bất ngờ dậy sóng với cú lật kèo mới trong đại án công nghệ 9 tỷ đô Theranos: nhóm luật sư của Elizabeth Holmes bất ngờ nộp đơn tố cáo có tới 28 TRIỆU tệp dữ liệu phòng lab từng bị ém nhẹm, trong khi công tố viên lập tức phản pháo gay gắt — còn bạn đời Billy Evans xuất hiện giữa tòa giữa lúc đang điều hành một startup xét nghiệm máu mới!
+
+Giải thích cực dễ hiểu như cho trẻ 5 tuổi qua 5 manh mối phá án: vì sao chỉ một giọt máu đầu ngón tay lại thuyết phục được các cựu Ngoại trưởng Mỹ, tỷ phú truyền thông và các quỹ lớn rót gần 1 tỷ đô tiền mặt, chuyện gì thực sự xảy ra sau cánh cửa phòng thí nghiệm bí mật, 28 triệu tệp hồ sơ kia là gì, và bài học đắt giá cho nhà đầu tư bước sang năm 2027.
+
+5 Manh Mối Chính:
+00:00 — Mở màn: Phiên tòa ngày 29/12/2026 & Quả bom 28 triệu tệp hồ sơ
+04:00 — Manh mối 1/5: Giấc mơ kỳ lân 9 tỷ đô dựng trên một giọt máu tí hon
+08:00 — Manh mối 2/5: Bên trong phòng lab bí mật & Cuộc chiến của người thổi còi
+12:00 — Manh mối 3/5: Vì sao các đại gia Phố Wall và Walgreens sập bẫy FOMO?
+16:00 — Manh mối 4/5: 28 triệu tệp dữ liệu là gì và tòa án hẹn ngày 09/02/2027 để làm gì?
+19:00 — Manh mối 5/5: Startup mới Haemanthus & Bẫy 'Thổi phồng trước, làm sau' ở Silicon Valley
+
+Xem trọn bộ Series Giải Mã Tỷ Đô: https://www.youtube.com/playlist?list=PLPmFft-WrXDw
+Công cụ tính lãi sàn TMĐT & thuế HKD 2026 miễn phí (BTD Group): https://tinhlaisan.btdgroup.vn
+
+Miễn trừ trách nhiệm: Nội dung nhằm mục đích giáo dục kiến thức tài chính, lịch sử công nghệ và tổng hợp hồ sơ tòa án công khai, KHÔNG phải lời khuyên đầu tư, y tế hay cáo buộc pháp lý.
+Nguồn tham khảo chính: Hồ sơ Tòa án Liên bang Quận Bắc California (Phiên 29/12/2026), Đơn kiện SEC (2018), Biên bản xét xử Bộ Tư pháp Mỹ (DOJ), CNN, CBS News, The Guardian, Wall Street Journal, Bloomberg, San Francisco Standard, Bad Blood Public Records.
+
+#GiaiMaTyDo #Theranos #ElizabethHolmes #SiliconValley #PhoWall #TaiChinh #CongNghe #Tap11]]></description>
+      <pubDate>Sun, 03 Jan 2027 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep11</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep11.mp3" length="19553009" type="audio/mpeg" />
+      <itunes:title>Cú Lật Kèo $9 Tỷ: 28 Triệu Hồ Sơ Bí Mật | Tập 11</itunes:title>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>Cuộc Chiến AI $410 Tỷ: Bí Mật Đánh Cắp Mô Hình | Tập 10</title>
+      <description><![CDATA[Báo cáo cuối năm 2026 của S&P Global Market Intelligence vừa công bố con số gây chấn động: giới đầu tư toàn cầu đã rót kỷ lục 410,24 tỷ USD vào AI chỉ qua 82 vòng gọi vốn khổng lồ — riêng OpenAI (122 tỷ USD) và Anthropic (65 tỷ USD) gom tới 46% tổng vốn đầu tư mạo hiểm toàn hành tinh!
+
+Nhưng phía sau hậu trường, Thung lũng Silicon lại rung chuyển bởi cuộc chiến pháp lý về bản quyền dữ liệu và kỹ thuật 'chưng cất mô hình' (Model Distillation) — nơi kẻ đi sau có thể học lỏm công thức của mô hình tỷ đô với chi phí rẻ hơn gấp trăm lần! Giải thích cực dễ hiểu như cho trẻ 5 tuổi qua 5 manh mối phá án:
+
+5 Manh Mối Chính:
+00:00 — Mở màn: 410,24 tỷ USD & Nghịch lý 'Thầy mất nghìn tỷ, Trò học vài xu'
+04:00 — Manh mối 1/5: Cỗ máy gom tiền kỷ lục 122 tỷ + 65 tỷ USD của hai gã khổng lồ AI
+08:00 — Manh mối 2/5: 'Chưng cất mô hình AI' là gì? Ví dụ quán trà chanh ai cũng hiểu
+12:00 — Manh mối 3/5: Cuộc chiến tòa án trăm tỷ đô về dữ liệu sạch & bản quyền
+16:00 — Manh mối 4/5: Vì sao Chip Nvidia & Lưới Điện khó bị sao chép hơn Phần Mềm?
+19:00 — Manh mối 5/5: Khi trí tuệ AI rẻ như nước lọc, ai thực sự kiếm được tiền thật năm 2027?
+
+Xem trọn bộ Series Giải Mã Tỷ Đô: https://www.youtube.com/playlist?list=PLPmFft-WrXDw
+Công cụ tính lãi sàn TMĐT & thuế HKD 2026 miễn phí (BTD Group): https://tinhlaisan.btdgroup.vn
+
+Miễn trừ trách nhiệm: Nội dung nhằm mục đích giáo dục kiến thức tài chính, công nghệ và tổng hợp hồ sơ công khai, KHÔNG phải lời khuyên đầu tư hay cáo buộc pháp lý.
+Nguồn tham khảo chính: Báo cáo S&P Global Market Intelligence 2026, Hồ sơ SEC công khai, Tòa án Liên bang Mỹ, Stanford HAI AI Index, Bloomberg.
+
+#GiaiMaTyDo #CuocChienAI #OpenAI #Anthropic #PhoWall #TaiChinh #CongNgheAI #Tap10]]></description>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep10</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep10.mp3" length="19553009" type="audio/mpeg" />
+      <itunes:title>Cuộc Chiến AI $410 Tỷ: Bí Mật Đánh Cắp Mô Hình | Tập 10</itunes:title>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>ChatGPT Vượt Facebook &amp; Cú Sốc 500 Tỷ Đô Cổ Phiếu AI | Tập 09</title>
+      <description><![CDATA[Dữ liệu Google Year-in-Search cuối năm 2026 vừa xác nhận cột mốc lịch sử: ChatGPT cán mốc 1,4 tỷ lượt tìm kiếm tại Mỹ (Top 4 toàn quốc), chính thức vượt mặt Facebook — đúng lúc Phố Wall rung lắc dữ dội trước hóa đơn 500 tỷ USD hạ tầng trung tâm dữ liệu AI và dòng tiền đổ sang bạc, vàng!
+
+Giải thích cực dễ hiểu như cho trẻ 5 tuổi qua 5 manh mối: vì sao thắng hàng tỷ người dùng AI lại bào mòn biên lợi nhuận ngắn hạn của Big Tech, nút thắt điện lực của đế chế chip AI và ai là người chiến thắng thực sự sau cuộc thanh lọc 2027.
+
+5 Manh Mối Chính:
+00:00 — Mở màn: 1,4 tỷ lượt tìm kiếm & Nghịch lý 500 tỷ USD
+04:00 — Manh mối 1/5: ChatGPT chiếm lĩnh 'cánh cửa đầu tiên' của Internet
+08:00 — Manh mối 2/5: Vì sao mỗi câu hỏi AI đắt gấp 10 lần tìm kiếm cũ?
+12:00 — Manh mối 3/5: 'Ngân hàng Trung ương AI' & Cơn khát điện lực
+16:00 — Manh mối 4/5: Vì sao dòng tiền lớn trú ẩn sang Bạc, Vàng & Tiền mặt?
+19:00 — Manh mối 5/5: Bong bóng hay cuộc cách mạng điện lực mới 2027?
+
+Công cụ tính lãi sàn TMĐT & thuế HKD 2026 miễn phí (BTD Group): https://tinhlaisan.btdgroup.vn
+Lưu ý: Nội dung phân tích dữ liệu kinh tế & giáo dục, KHÔNG phải lời khuyên đầu tư tài chính.
+Nguồn tham khảo: Google Year in Search 2026, Báo cáo SEC 10-K, Cục Dự trữ Liên bang Mỹ (FRED), IEA.
+
+#GiaiMaTyDo #ChatGPT #Nvidia #PhoWall #TaiChinh #CongNgheAI #Tap09]]></description>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep09</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep09.mp3" length="19553009" type="audio/mpeg" />
+      <itunes:title>ChatGPT Vượt Facebook &amp; Cú Sốc 500 Tỷ Đô Cổ Phiếu AI | Tập 09</itunes:title>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>Vì Sao Phố Wall Đang Xả Cổ Phiếu Công Nghệ? 5 Dấu Hiệu | Tập 08</title>
+      <description><![CDATA[Sóng ngầm nóng nhất Phố Wall cuối tháng 12/2026: Các quỹ phòng hộ âm thầm hạ đòn bẩy và xả cổ phiếu công nghệ, còn Warren Buffett đưa kho tiền mặt & trái phiếu Kho bạc của Berkshire Hathaway lên gần 400 tỷ USD — trong khi Big Tech đốt tới 600–700 tỷ USD/năm xây trung tâm dữ liệu AI!
+
+Trong [Tập 08] Giải Mã Tỷ Đô (Hoạt họa 2D v6.3 Giải thích cực dễ hiểu + 5 Dấu hiệu Báo động), Thám Tử Giáo Sư Tỷ Đô bóc tách từng dấu hiệu trước mọi cú sập:
+00:00 — Mở đầu: Vì sao tiền lớn rút quân & kho tiền mặt ~$400B của Buffett?
+02:05 — Dấu hiệu 1/5 (Chương 1): Hóa đơn CapEx $600–$700 tỷ/năm & quả bom khấu hao chip AI
+06:10 — Dấu hiệu 2/5 (Chương 2): Quỹ phòng hộ cắt đòn bẩy & định giá Shiller CAPE Top 3 trong 100 năm
+10:15 — Dấu hiệu 3/5 (Chương 3): Vòng lặp tài chính khép kín & cảnh báo của Michael Burry
+14:00 — Dấu hiệu 4/5 (Chương 4): Bóng ma năm 2000 — Cisco rơi -85% & bài học Global Crossing
+17:20 — Dấu hiệu 5/5 (Chương 5): Vì sao 2026 KHÔNG giống hoàn toàn 2000? Kịch bản 'túi khí' thanh lọc!
+
+Xem trọn bộ Series Giải Mã Tỷ Đô: https://www.youtube.com/playlist?list=PLPmFft-WrXDw
+
+Miễn trừ trách nhiệm: Nội dung nhằm mục đích giáo dục kiến thức tài chính, lịch sử thị trường và phân tích thông tin công khai, KHÔNG phải lời khuyên đầu tư hay khuyến nghị mua/bán bất kỳ cổ phiếu nào.
+
+Nguồn tham khảo chính:
+- Berkshire Hathaway Quarterly 10-Q Filings & Shiller CAPE Historical Dataset
+- Nasdaq, Bloomberg, Financial Times & Prime Brokerage Equity Flow Reports
+- Archival Market History: Cisco Systems (2000–2002), Global Crossing (2001–2002), Nasdaq Composite 2000 Peak
+
+#GiaiMaTyDo #PhoWall #CoPhieuCongNghe #BongBongAI #WarrenBuffett #Tap08]]></description>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep08</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep08.mp3" length="19456878" type="audio/mpeg" />
+      <itunes:title>Vì Sao Phố Wall Đang Xả Cổ Phiếu Công Nghệ? 5 Dấu Hiệu | Tập 08</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>[Tập 07] Bê Bối Rúng Động Nvidia: 138 Lần 'Tôi Không Nhớ' &amp; Cú Sốc Trăm Tỷ Đô</title>
+      <description><![CDATA[Cơn địa chấn nóng nhất Thung lũng Silicon cuối tháng 12/2026: CEO Nvidia Jensen Huang đột ngột từ chức giữa tháng 11 rồi được phục chức chưa đầy 2 tuần sau, đối mặt phiên điều trần căng thẳng tại Thượng viện Mỹ với 138 câu trả lời 'Tôi không nhớ' trong phiên họp kín, cáo trạng đường dây tuồn chip 2,5 tỷ USD và tiết lộ mới của Financial Times về hãng kiểm toán PwC!
+
+Trong [Tập 07] Giải Mã Tỷ Đô (Hoạt họa 2D Giải thích cực dễ hiểu + 6 Manh Mối Điều Tra), Thám Tử Giáo Sư Tỷ Đô bóc tách từng mảnh ghép sự thật:
+00:00 — Mở đầu: Cú sốc từ chức, phục chức & 138 lần 'Tôi không nhớ'
+02:10 — Manh mối 1/6 (Chương 1): 2 tuần đảo ngược ghế CEO & cấu trúc phẳng không có COO
+06:30 — Manh mối 2/6 (Chương 2): Cáo trạng $2,5 tỷ buôn lậu chip & bài toán truy vết GPU
+10:15 — Manh mối 3/6 (Chương 3): Sân khấu Thượng viện Mỹ & biên bản họp kín tháng 12/2026
+14:10 — Manh mối 4 & 5/6 (Chương 4): Phóng sự Financial Times về PwC & Tổng Chưởng lý New York
+17:20 — Manh mối 6/6 (Chương 5): Tuyển Giám đốc Tuân thủ đầu tiên & câu chuyện gia sản $100 tỷ
+
+Xem trọn bộ Series Giải Mã Tỷ Đô: https://www.youtube.com/playlist?list=PLPmFft-WrXDw
+
+Miễn trừ trách nhiệm: Nội dung mang tính giáo dục kinh tế, quản trị doanh nghiệp và thông tin báo chí công khai, không phải khuyến nghị đầu tư hay kết luận pháp lý. Mọi tình tiết đều trích dẫn theo tường thuật công khai của báo chí quốc tế và hồ sơ Quốc hội/Tòa án Mỹ tính đến tháng 12/2026.
+
+Nguồn tham khảo chính:
+- Financial Times (Late Dec 2026 — Nvidia / PwC CEO Paul Griggs report)
+- The Guardian (Dec 2026 — Closed-door Congressional transcripts, 138 'I don't recall')
+- TechCrunch (Nov–Dec 2026 — Senate hearings, foreign national disclosures, board reinstatement)
+- CNN Business, Forbes, Britannica, Independent, Los Angeles Times, Futurism, The Edge Malaysia
+
+#GiaiMaTyDo #Nvidia #JensenHuang #Tap07 #GiaiThichDeHieu #TaiChinh #CongNgheAI]]></description>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep07</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep07.mp3" length="19350299" type="audio/mpeg" />
+      <itunes:title>[Tập 07] Bê Bối Rúng Động Nvidia: 138 Lần 'Tôi Không Nhớ' &amp; Cú Sốc Trăm Tỷ Đô</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>[Tập 06] Vụ Lừa Đảo 32 Tỷ Đô Của FTX — Giải Thích Như Cho Trẻ 5 Tuổi</title>
+      <description><![CDATA[Làm sao một thanh niên 30 tuổi tóc xù, mặc quần đùi, vừa họp gọi vốn hàng trăm triệu đô vừa chơi game Liên Minh Huyền Thoại... lại dựng nên đế chế 32 tỷ USD rồi làm bốc hơi sạch toàn bộ chỉ trong đúng 72 giờ?
+
+Trong [Tập 06] Giải Mã Tỷ Đô — phong cách Hoạt họa 2D Giải thích cực dễ hiểu (Explained Like You're 5), Giáo Sư Tỷ Đô sẽ bóc trần toàn bộ vụ lừa đảo FTX & Sam Bankman-Fried: từ cỗ máy in tiền chênh lệch giá Bitcoin Nhật Bản, căn penthouse 40 triệu USD ở Bahamas, dòng code bí mật allow_negative rút ruột 8 tỷ USD tiền khách hàng, cú Tweet lịch sử của CZ Binance cho đến phiên tòa thế kỷ và bản án 25 năm tù liên bang!
+
+Các chương chính:
+00:00 — Mở đầu: 32 tỷ USD bốc hơi trong 72 giờ
+01:15 — Chương 1: Thiên tài toán học MIT & cỗ máy in tiền chênh lệch giá Nhật Bản
+05:10 — Chương 2: Màn hóa trang tỷ phú quần đùi & biệt thự 40 triệu USD ở Bahamas
+09:30 — Chương 3: Đường ống bí mật rút ruột 8 tỷ USD & trò ảo thuật đồng xu FTT
+14:20 — Chương 4: 72 giờ địa ngục — Một dòng Tweet đánh sập đế chế 32 tỷ đô
+17:50 — Chương 5: Phiên tòa thế kỷ, bản án 25 năm tù & 3 bài học bảo vệ túi tiền
+
+Xem trọn bộ Series Giải Mã Tỷ Đô: https://www.youtube.com/playlist?list=PLPmFft-WrXDw
+
+Miễn trừ trách nhiệm: Video mang tính giáo dục tài chính và giải trí lịch sử kinh tế, không phải khuyến nghị đầu tư. Mọi tình tiết vụ án được tổng hợp từ hồ sơ công khai của Tòa án Liên bang Quận Nam New York (United States v. Samuel Bankman-Fried), hồ sơ phá sản Chương 11 Delaware và các nguồn báo chí uy tín.
+
+Nguồn tham khảo chính:
+- U.S. Department of Justice (SDNY Sentencing Press Release, March 28, 2024)
+- United States v. Samuel Bankman-Fried (CourtListener / Federal Trial Transcripts, Oct-Nov 2023)
+- FTX Trading Ltd. Chapter 11 First Day Declaration by John J. Ray III (Delaware Bankruptcy Court, Nov 2022)
+- CoinDesk (Ian Allison, Nov 2, 2022 — Alameda Research Balance Sheet Leak)
+- The Wall Street Journal, Bloomberg, Reuters, Financial Times, CNBC, Forbes, The New York Times, Sequoia Capital Archive
+
+#GiaiMaTyDo #FTX #SamBankmanFried #Tap06 #GiaiThichDeHieu #TaiChinh #LichSuKinhTe]]></description>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep06</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep06.mp3" length="22850289" type="audio/mpeg" />
+      <itunes:title>[Tập 06] Vụ Lừa Đảo 32 Tỷ Đô Của FTX — Giải Thích Như Cho Trẻ 5 Tuổi</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>23:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>Vì Sao OpenAI Đốt 14 Tỷ USD/Năm &amp; Canh Bạc 1,4 Nghìn Tỷ Đô?</title>
+      <description><![CDATA[Cứ mỗi giây trôi qua, công ty AI nổi tiếng nhất hành tinh lại đốt thêm ước tính 444 USD tiền mặt — lên tới 14 tỷ USD mỗi năm — nhưng vẫn ký loạt cam kết thuê hạ tầng tính toán khổng lồ tới 1,4 nghìn tỷ USD cùng Microsoft, Oracle, Nvidia, Broadcom và SoftBank.
+
+Trong tập phóng sự điều tra tài chính Giải Mã Tỷ Đô:
+00:00 — Mở đầu: Thực tế đốt 444 USD mỗi giây
+01:10 — Phần 1: Tổ chức phi lợi nhuận năm 2015 viết lại luật chơi
+04:35 — Phần 2: Năm ngày tháng 11/2023 suýt đánh sập đế chế AI
+07:55 — Phần 3: Lò đốt 14 tỷ đô mỗi năm (hơn 90% người dùng miễn phí)
+11:45 — Phần 4: Siêu dự án Stargate & mạng lưới hứa chi 1,4 nghìn tỷ USD
+15:50 — Phần 5: Tiếng vọng bong bóng cáp quang 1999 vs tuổi thọ chip 3 năm
+18:45 — Phần 6: Giờ phán quyết 2027 — Tác nhân AI, Quảng cáo hay Siêu IPO?
+
+Xem trọn bộ Series Giải Mã Tỷ Đô: https://www.youtube.com/playlist?list=PLPmFft-WrXDw
+
+Lưu ý: Nội dung mang tính báo chí tài chính và giáo dục kiến thức kinh tế, không phải khuyến nghị đầu tư. Video có sử dụng đồ họa và giọng đọc tổng hợp hỗ trợ AI.
+
+#OpenAI #SamAltman #GiaiMaTyDo #TaiChinh #CongNgheAI #Nvidia #SoftBank #PhongSuTaiChinh]]></description>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep05</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep05.mp3" length="19659589" type="audio/mpeg" />
+      <itunes:title>Vì Sao OpenAI Đốt 14 Tỷ USD/Năm &amp; Canh Bạc 1,4 Nghìn Tỷ Đô?</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>Vòng Xoáy Nợ AI 500 Tỷ Đô: CoreWeave, Nvidia &amp; OpenAI Đang Đánh Cược Gì?</title>
+      <description><![CDATA[Bên trong những nhà kho công nghiệp ở New Jersey là dàn chip AI trị giá hơn cả một tòa chọc trời Manhattan — nhưng gần như chẳng đồng nào được trả bằng tiền mặt.
+
+Bảy năm trước, CoreWeave chỉ là ba tay buôn khí đốt tự nhiên lắp card đồ họa đào tiền ảo trong gara ở New Jersey. Đến năm 2026, họ đã tạo nên tiền lệ chưa từng có: đem chính những con chip GPU mất giá sau 3 năm đi thế chấp ngân hàng và các quỹ tín dụng Phố Wall để vay gần 50 tỷ USD — châm ngòi cho vòng xoáy nợ AI 500 tỷ USD nối liền Nvidia, OpenAI, Meta và Microsoft.
+
+Phóng sự điều tra dài 21 phút lần theo từng dòng thuyết minh tài chính S-1, hợp đồng pháp nhân SPV và bài toán khấu hao phần cứng sinh tử quyết định cục diện năm 2027.
+
+Các phần chính:
+00:00 — Mở đầu: Kho Chip Tỷ Đô Vay Nợ
+01:05 — Phần 1: Ba Tay Buôn Khí Đốt & Cú Sập Tiền Ảo
+04:30 — Phần 2: Biến Chip Thành Tài Sản Thế Chấp Phố Wall
+08:30 — Phần 3: Vòng Xoáy Tiền Tệ 500 Tỷ Đô
+12:45 — Phần 4: Quả Bom Khấu Hao GPU Sau 3 Năm
+16:30 — Phần 5: Hợp Đồng Thuê Ngầm & Lưới Điện Quốc Gia
+19:20 — Phần 6: Phép Thử Toán Học Năm 2027
+
+Xem tập trước — Vì Sao Oracle Sụp Đổ (Bẫy Nợ 300 Tỷ$): https://www.youtube.com/watch?v=d3vt7hvxamc
+Xem tập trước — Đế Chế 3 Nghìn Tỷ USD Nvidia: https://www.youtube.com/watch?v=ifFeUYcK_V8
+
+#GiaiMaTyDo #CoreWeave #Nvidia #OpenAI #TaiChinhMy #PhoWall #NoAI #PhongSuTaiChinh #CongNgheAI]]></description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep04</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep04.mp3" length="19369943" type="audio/mpeg" />
+      <itunes:title>Vòng Xoáy Nợ AI 500 Tỷ Đô: CoreWeave, Nvidia &amp; OpenAI Đang Đánh Cược Gì?</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>Vì Sao Oracle Sụp Đổ? Cái Bẫy Nợ Đám Mây AI 300 Tỷ Đô</title>
+      <description><![CDATA[Cuối năm 2025, Oracle làm chấn động Phố Wall với hợp đồng đám mây AI Stargate trị giá hơn 300 tỷ USD cùng OpenAI, thổi vốn hóa tăng vọt chỉ sau một đêm. Nhưng chỉ vài tháng sau, dòng tiền tự do âm kỷ lục, hóa đơn đầu tư hạ tầng 95 tỷ USD/năm và núi nợ trái phiếu đã châm ngòi cho cú bán tháo khốc liệt.
+
+Xem thêm tập trước của Giải Mã Tỷ Đô:
+- Tập 02: https://youtu.be/dzUe8fAxm4o
+
+MỤC LỤC PHIM TÀI LIỆU:
+00:00 Cơn Bão Bán Tháo Cổ Phiếu Oracle (ORCL)
+00:45 Hồi 1: Kẻ Chiếu Dưới Bị Lãng Quên (1977–2020)
+04:03 Hồi 2: Cú Áp Phe Siêu Tổ Hợp Stargate 300 Tỷ Đô
+07:46 Hồi 3: Cái Bẫy Đốt Tiền Mặt 90 Tỷ Đô Trước Khi Thu Lãi
+11:25 Hồi 4: Cú Sốc Nợ 135 Tỷ Đô & Làn Sóng Phòng Vệ Trái Phiếu
+14:35 Hồi 5: Kế Hoạch Thoát Hiểm 110 Tỷ Đô Của Oracle
+17:19 Hồi 6: Lời Cảnh Tỉnh Cho Cơn Sốt Hạ Tầng AI Năm 2027
+
+Đăng ký kênh Giải Mã Tỷ Đô để theo dõi các hồ sơ phá án tài chính & công nghệ toàn cầu.
+
+Công bố minh bạch: Tác phẩm phóng sự tài liệu lịch sử & giáo dục này có sử dụng thuyết minh AI đa giọng đọc, đồ họa dữ liệu tòa soạn và cảnh quay AI minh họa kết hợp tư liệu báo chí hợp pháp. Nội dung chỉ phân tích sự kiện & báo cáo tài chính công khai, KHÔNG phải lời khuyên đầu tư tài chính.]]></description>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep03</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep03.mp3" length="19601910" type="audio/mpeg" />
+      <itunes:title>Vì Sao Oracle Sụp Đổ? Cái Bẫy Nợ Đám Mây AI 300 Tỷ Đô</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>Twitter Từ Thảm Họa 44 Tỷ Đô Lột Xác Thành Đế Chế AI 100 Tỷ Đô Thế Nào?</title>
+      <description><![CDATA[Tháng 10/2022, Elon Musk chi 44 tỷ USD mua lại Twitter khi công ty đang lỗ 4 triệu USD mỗi ngày. Chỉ sau một năm, 80% nhân sự bị sa thải, nhãn hàng lớn rút sạch quảng cáo và Phố Wall hạ định giá tới 79% xuống còn 9,4 tỷ USD. Nhưng đằng sau cơn hỗn loạn ấy là nước cờ táo bạo: dựng siêu máy tính AI 200.000 GPU Colossus trong 122 ngày, vượt qua các cuộc chiến pháp lý toàn cầu và biến X cùng xAI thành đế chế vượt mốc 100 tỷ USD.
+
+Xem lại Tập 01 (Đế chế Nvidia 3 Nghìn Tỷ USD): https://www.youtube.com/watch?v=ifFeUYcK_V8
+
+Mục lục:
+0:00 Sai lầm 44 tỷ USD?
+0:28 Phần 1: Dòng Tweet Bốc Đồng 44 Tỷ Đô
+3:20 Phần 2: Đốt Cháy Ngôi Nhà Cũ (Định giá rơi -79%)
+6:50 Phần 3: Khai Tử Chim Xanh, Nuôi Bộ Não AI (122 Ngày Colossus)
+10:25 Phần 4: Cú Lật Kèo Hơn 100 Tỷ Đô & 3 Phao Cứu Sinh
+15:10 Phần 5: Cuộc Chiến Pháp Lý Toàn Cầu (EU, Brazil & OpenAI)
+17:45 Phần 6: Hệ Sinh Thái Vạn Năng (X Money, Starlink & Optimus)
+
+#ElonMusk #Twitter #xAI #GiaiMaTyDo #KinhDoanh #CongNgheAI]]></description>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep02</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep02.mp3" length="19625734" type="audio/mpeg" />
+      <itunes:title>Twitter Từ Thảm Họa 44 Tỷ Đô Lột Xác Thành Đế Chế AI 100 Tỷ Đô Thế Nào?</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>20:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+    <item>
+      <title>3 Chàng Trai Ngồi Quán Bình Dân Dựng Đế Chế 3 Nghìn Tỷ USD Như Thế Nào?</title>
+      <description><![CDATA[Năm 1993, ba kỹ sư ngồi tại quán ăn bình dân Denny's ở San Jose đã đặt nền móng cho tập đoàn suýt phá sản hai lần trước khi trở thành đế chế chip AI 3 nghìn tỷ USD. Phóng sự tài chính bởi Giải Mã Tỷ Đô.]]></description>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0700</pubDate>
+      <guid isPermaLink="false">btd-ai-media-giaima-tydo-vn-ep01</guid>
+      <enclosure url="https://btdailabs-hub.github.io/btd-podcast-rss/episodes/vn/ep01.mp3" length="8467896" type="audio/mpeg" />
+      <itunes:title>3 Chàng Trai Ngồi Quán Bình Dân Dựng Đế Chế 3 Nghìn Tỷ USD Như Thế Nào?</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>08:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://btdailabs-hub.github.io/btd-podcast-rss/assets/cover_giaima_tydo_vn.jpg" />
+    </item>
+  </channel>
+</rss>
